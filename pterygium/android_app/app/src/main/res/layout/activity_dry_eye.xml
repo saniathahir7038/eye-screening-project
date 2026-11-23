@@ -15,7 +15,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:background="@drawable/badge_progress_background"
-            android:text="@string/hardware_test_ready"
+            android:text="RESEARCH VIDEO DEMONSTRATION"
             android:textColor="@color/result_suspected"
             android:textSize="11sp"
             android:textStyle="bold" />
@@ -83,6 +83,35 @@
             android:paddingLeft="12dp"
             android:paddingRight="12dp" />
 
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Symptoms during the past seven days" android:textStyle="bold"
+                android:textColor="@color/text_primary" android:textSize="17sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:text="Simple prototype checklist. Answers provide context for the video result." />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:text="Dry or gritty feeling"
+                android:textColor="@color/text_primary" android:textSize="15sp" />
+            <Spinner android:id="@+id/dryEyeDryness" android:layout_width="match_parent"
+                android:layout_height="52dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="Burning or stinging"
+                android:textColor="@color/text_primary" android:textSize="15sp" />
+            <Spinner android:id="@+id/dryEyeBurning" android:layout_width="match_parent"
+                android:layout_height="52dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="Vision briefly blurs and clears after blinking"
+                android:textColor="@color/text_primary" android:textSize="15sp" />
+            <Spinner android:id="@+id/dryEyeBlur" android:layout_width="match_parent"
+                android:layout_height="52dp" />
+        </LinearLayout>
+
         <Button
             android:id="@+id/recordDryEyeVideoButton"
             android:layout_width="match_parent"
@@ -95,6 +124,10 @@
             android:textColor="@color/on_primary"
             android:textSize="16sp"
             android:textStyle="bold" />
+
+        <Button android:id="@+id/chooseDryEyeVideoButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp" android:layout_marginTop="8dp"
+            android:text="Analyse a saved Placido video" android:textAllCaps="false" />
 
         <TextView
             android:layout_width="match_parent"
@@ -139,7 +172,6 @@
             android:layout_width="match_parent"
             android:layout_height="260dp"
             android:layout_marginTop="18dp"
-            android:background="@drawable/module_card_background"
             android:contentDescription="@string/dry_eye_video_description"
             android:keepScreenOn="true"
             android:visibility="gone" />
@@ -153,6 +185,35 @@
             android:text="@string/dry_eye_no_video"
             android:textColor="@color/text_secondary"
             android:textSize="15sp" />
+
+        <TextView android:id="@+id/dryEyeReviewText"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:padding="16dp"
+            android:background="@drawable/module_card_background"
+            android:textColor="@color/text_primary" android:textSize="16sp"
+            android:visibility="gone" />
+        <Button android:id="@+id/dryEyeShowBlink"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:layout_marginTop="8dp"
+            android:text="Watch detected blink" android:textAllCaps="false" android:visibility="gone" />
+        <Button android:id="@+id/dryEyeShowChange"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:layout_marginTop="8dp"
+            android:text="Watch detected change" android:textAllCaps="false" android:visibility="gone" />
+        <Button android:id="@+id/shareDryEyeSummary"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:layout_marginTop="8dp"
+            android:text="Share symptom and video summary" android:textAllCaps="false" android:visibility="gone" />
+
+        <Button
+            android:id="@+id/shareDryEyeReportButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:minHeight="52dp"
+            android:text="Share analysis report"
+            android:textAllCaps="false"
+            android:visibility="gone" />
 
         <Button
             android:id="@+id/shareDryEyeVideoButton"

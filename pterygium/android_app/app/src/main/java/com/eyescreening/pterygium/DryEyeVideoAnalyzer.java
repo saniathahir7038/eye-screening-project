@@ -4,127 +4,86 @@ import android.content.Context;
 import android.graphics.Bitmap;
 import android.media.MediaMetadataRetriever;
 import android.net.Uri;
-
-import java.util.ArrayList;
-import java.util.List;
+import android.os.Build;
 
 final class DryEyeVideoAnalyzer {
-    enum State { NO_INSTABILITY, SUSPECTED, INCONCLUSIVE }
-
+    enum State { NO_SIGNAL_CHANGE, EARLY_SIGNAL_CHANGE, SIGNAL_CHANGE, PARTIAL_OBSERVATION, INCONCLUSIVE }
     static final class Result {
-        final State state;
-        final double nibutSeconds;
-        final double blinkSeconds;
-        final double analysedSeconds;
-        final String detail;
-
-        Result(State state, double nibutSeconds, double blinkSeconds,
-               double analysedSeconds, String detail) {
-            this.state = state;
-            this.nibutSeconds = nibutSeconds;
-            this.blinkSeconds = blinkSeconds;
-            this.analysedSeconds = analysedSeconds;
-            this.detail = detail;
-        }
+        final State state;final double signalIntervalSeconds,blinkSeconds,analysedSeconds;final String detail;
+        java.io.File reportZip;
+        String reportError;
+        Result(State state,double interval,double blink,double duration,String detail){this.state=state;this.signalIntervalSeconds=interval;this.blinkSeconds=blink;this.analysedSeconds=duration;this.detail=detail;}
     }
-
     private DryEyeVideoAnalyzer() {}
-
-    static Result analyse(Context context, Uri uri) {
-        MediaMetadataRetriever retriever = new MediaMetadataRetriever();
+    static Result analyse(Context context,Uri uri) {
+        DryEyeReport report=null;String error=null;
+        try{report=new DryEyeReport(context,uri);}catch(Exception failure){error=failure.getClass().getSimpleName();}
+        Result result=analyse(context,uri,report);
+        if(report!=null)try{result.reportZip=report.finish(result);}catch(Exception failure){error=failure.getClass().getSimpleName();}
+        result.reportError=error;
+        return result;
+    }
+    private static Result analyse(Context context,Uri uri,DryEyeReport report) {
+        MediaMetadataRetriever retriever=new MediaMetadataRetriever();PlacidoSegmentationEngine engine=null;
         try {
-            retriever.setDataSource(context, uri);
-            String durationValue = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION);
-            long durationMs = durationValue == null ? 0 : Long.parseLong(durationValue);
-            if (durationMs < 2500) {
-                return inconclusive(durationMs / 1000.0, "Video is too short. Record one blink followed by at least 10 seconds with the eye open.");
-            }
-            long stepMs = 250;
-            List<Double> means = new ArrayList<>();
-            List<Double> edges = new ArrayList<>();
-            for (long time = 0; time <= durationMs; time += stepMs) {
-                Bitmap frame = retriever.getFrameAtTime(time * 1000,
-                        MediaMetadataRetriever.OPTION_CLOSEST);
-                if (frame == null) continue;
-                Bitmap small = Bitmap.createScaledBitmap(frame, 160, 120, true);
-                double sum = 0;
-                double edge = 0;
-                int[] row = new int[160 * 120];
-                small.getPixels(row, 0, 160, 0, 0, 160, 120);
-                double[] gray = new double[row.length];
-                for (int i = 0; i < row.length; i++) {
-                    int pixel = row[i];
-                    gray[i] = (0.299 * ((pixel >> 16) & 255)
-                            + 0.587 * ((pixel >> 8) & 255) + 0.114 * (pixel & 255));
-                    sum += gray[i];
+            retriever.setDataSource(context,uri);
+            String value=retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION);
+            long duration=value==null?0:Long.parseLong(value);
+            if(report!=null)report.videoMetadata(retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_WIDTH),
+                    retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT),
+                    retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_ROTATION),value);
+            if(duration<2500||duration>60000)return inconclusive(duration/1000.0,"Use a 3 to 60 second eye video with a comfortable blink and a stable open-eye interval.");
+            engine=new PlacidoSegmentationEngine(context);
+            TrackedTearSignal timeline=null;
+            for(long time:new long[]{duration/3,duration*2/3,0}) {
+                Bitmap anchor=frame(retriever,time);if(anchor==null)continue;
+                PlacidoSegmentationEngine.Result ring=engine.analyseAligned(anchor);
+                if(ring!=null&&ring.accepted) {
+                    if(report!=null)report.anchor(time,anchor,ring);
+                    RingVideoTracker.Frame trackingAnchor=trackingFrame(anchor);
+                    double scale=trackingAnchor.width/(double)anchor.getWidth();
+                    timeline=new TrackedTearSignal(
+                            (ring.sourceLeft+ring.centerX*ring.sourceSide/512.0)*scale,
+                            (ring.sourceTop+ring.centerY*ring.sourceSide/512.0)*scale,
+                            ring.sourceSide*scale);
                 }
-                for (int y = 1; y < 119; y++) {
-                    for (int x = 1; x < 159; x++) {
-                        int i = y * 160 + x;
-                        edge += Math.abs(gray[i] - gray[i - 1]) + Math.abs(gray[i] - gray[i - 160]);
-                    }
-                }
-                means.add(sum / gray.length);
-                edges.add(edge / (158.0 * 118.0 * 2.0));
-                if (small != frame) small.recycle();
-                frame.recycle();
+                anchor.recycle();if(timeline!=null)break;
             }
-            if (means.size() < 10) return inconclusive(durationMs / 1000.0, "Not enough video frames could be decoded.");
-
-            int blink = -1;
-            double blinkChange = 0;
-            for (int i = 1; i < means.size(); i++) {
-                double change = Math.abs(means.get(i) - means.get(i - 1));
-                if (change > blinkChange) {
-                    blinkChange = change;
-                    blink = i;
-                }
+            engine.close();engine=null;
+            if(timeline==null)return inconclusive(duration/1000.0,"A reflected Placido-ring pattern was not recognised in the video. A general eye video is not enough for this test.");
+            for(long time=0;time<duration;time+=125) {
+                if(Thread.currentThread().isInterrupted())return inconclusive(duration/1000.0,"Analysis cancelled.");
+                Bitmap decoded=frame(retriever,time);if(decoded==null)continue;
+                RingVideoTracker.Frame image=trackingFrame(decoded);
+                RingVideoTracker.Sample sample=timeline.addFrame(time,image);
+                if(report!=null)report.frame(time,decoded,image,sample);
+                decoded.recycle();
             }
-            if (blink < 0 || blinkChange < 8.0) {
-                return inconclusive(durationMs / 1000.0,
-                        "No clear blink was detected. Keep the rings centred, blink once, then hold the eye open.");
-            }
-            int baselineStart = Math.min(edges.size() - 1, blink + 2);
-            int baselineEnd = Math.min(edges.size(), baselineStart + 5);
-            if (baselineEnd - baselineStart < 3) return inconclusive(durationMs / 1000.0, "Too little open-eye video followed the blink.");
-            double baseline = 0;
-            for (int i = baselineStart; i < baselineEnd; i++) baseline += edges.get(i);
-            baseline /= baselineEnd - baselineStart;
-            if (baseline < 4.0) return inconclusive(durationMs / 1000.0, "Placido rings were not sharp enough for tear-film analysis.");
-
-            int sustained = 0;
-            int breakIndex = -1;
-            for (int i = baselineEnd; i < edges.size(); i++) {
-                if (edges.get(i) < baseline * 0.78) sustained++; else sustained = 0;
-                if (sustained >= 3) {
-                    breakIndex = i - 2;
-                    break;
-                }
-            }
-            double blinkSeconds = blink * 0.25;
-            if (breakIndex >= 0) {
-                double nibut = Math.max(0, breakIndex * 0.25 - blinkSeconds);
-                return new Result(nibut < 10 ? State.SUSPECTED : State.NO_INSTABILITY,
-                        nibut, blinkSeconds, durationMs / 1000.0,
-                        "A sustained reduction in the reflected-ring signal was detected.");
-            }
-            double observed = durationMs / 1000.0 - blinkSeconds;
-            if (observed < 10) return inconclusive(durationMs / 1000.0,
-                    "No break was found, but less than 10 seconds after the blink was available.");
-            return new Result(State.NO_INSTABILITY, observed, blinkSeconds,
-                    durationMs / 1000.0, "No sustained ring break was found during the observed period.");
-        } catch (Exception error) {
-            return inconclusive(0, "The video could not be analysed on this phone.");
-        } finally {
-            try {
-                retriever.release();
-            } catch (Exception ignored) {
-                // The analysis result is still valid when decoder cleanup reports an error.
-            }
-        }
+            TearSignalTimeline.Result signal=timeline.analyse();
+            if(report!=null)report.trace(timeline.traceCsv());
+            if(signal.kind==TearSignalTimeline.Kind.INCONCLUSIVE)return inconclusive(duration/1000.0,signal.detail);
+            if(signal.kind==TearSignalTimeline.Kind.PARTIAL_OBSERVATION)
+                return new Result(State.PARTIAL_OBSERVATION,signal.intervalSeconds,signal.blinkSeconds,duration/1000.0,signal.detail);
+            State state=signal.kind==TearSignalTimeline.Kind.CHANGE?(signal.intervalSeconds<10?State.EARLY_SIGNAL_CHANGE:State.SIGNAL_CHANGE):State.NO_SIGNAL_CHANGE;
+            return new Result(state,signal.intervalSeconds,signal.blinkSeconds,duration/1000.0,signal.detail+
+                    " This is an experimental image-signal interval, not clinically validated NIBUT or a dry-eye diagnosis.");
+        }catch(Exception error){return inconclusive(0,"Video analysis failed ("+error.getClass().getSimpleName()+"). Choose another saved recording.");}
+        finally{if(engine!=null)try{engine.close();}catch(Exception ignored){}try{retriever.release();}catch(Exception ignored){}}
     }
-
-    private static Result inconclusive(double duration, String detail) {
-        return new Result(State.INCONCLUSIVE, Double.NaN, Double.NaN, duration, detail);
+    private static RingVideoTracker.Frame trackingFrame(Bitmap source) {
+        double scale=Math.min(1,1280.0/Math.max(source.getWidth(),source.getHeight()));
+        int width=Math.max(2,(int)Math.round(source.getWidth()*scale));
+        int height=Math.max(2,(int)Math.round(source.getHeight()*scale));
+        Bitmap small=Bitmap.createScaledBitmap(source,width,height,true);
+        int[] pixels=new int[width*height];small.getPixels(pixels,0,width,0,0,width,height);
+        double[] gray=new double[pixels.length];
+        for(int i=0;i<pixels.length;i++)gray[i]=.299*((pixels[i]>>16)&255)+.587*((pixels[i]>>8)&255)+.114*(pixels[i]&255);
+        if(small!=source)small.recycle();
+        return new RingVideoTracker.Frame(width,height,gray);
     }
+    private static Bitmap frame(MediaMetadataRetriever retriever,long milliseconds) {
+        return Build.VERSION.SDK_INT>=27?retriever.getScaledFrameAtTime(milliseconds*1000,MediaMetadataRetriever.OPTION_CLOSEST,1280,1280)
+                :retriever.getFrameAtTime(milliseconds*1000,MediaMetadataRetriever.OPTION_CLOSEST);
+    }
+    private static Result inconclusive(double duration,String detail){return new Result(State.INCONCLUSIVE,Double.NaN,Double.NaN,duration,detail);}
 }
