@@ -1,0 +1,13 @@
+{
+  "source_build_version": "0.9.18-dry-eye-review",
+  "latest_dry_eye_report_version": "0.9.17-ring-similarity-tracking",
+  "device_reported": "OnePlus LE2101 (user identifies OnePlus 9R)",
+  "android_api_reported": 34,
+  "ram_gb": null,
+  "processor_verified": null,
+  "peak_ram_by_module": null,
+  "cpu_by_module": null,
+  "airplane_mode_test_recorded": false,
+  "source_manifest_internet_permission": false,
+  "notes": "Source inspection of AndroidManifest.xml finds no INTERNET permission. This is architecture evidence, not a recorded airplane-mode test or a merged-APK permission audit. Video duration is not processing time."
+}

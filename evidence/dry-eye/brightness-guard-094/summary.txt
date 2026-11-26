@@ -1,0 +1,14 @@
+Dry-eye phone analysis report
+
+This is an engineering report, not a dry-eye diagnosis or validated NIBUT.
+Result: PARTIAL_OBSERVATION
+Image brightness changed substantially at 5.63 seconds. The continuous usable section after the candidate blink was 4.00 seconds. Later frames were excluded; no signal-change time is inferred from this interruption.
+
+report.json: source hash, app/device/decoder information and result.
+trace.csv: requested times, measured signal, tracking and baseline checks, and interval inclusion. NaN means not evaluated.
+aligned-*.png: measured crops rounded to 8-bit gray for viewing.
+sample-*.bin: exact measured crop pixels: big-endian int64 requested time in ms, followed by 25600 IEEE754 float64 gray values in row-major order, 160x160.
+preview-*.jpg: reduced, lossy source previews, not analysis input.
+anchor.png: lossless decoded anchor frame used for model localisation.
+
+No original video or source URI is included. The report contains eye images. It stays on the phone until you choose to share it.

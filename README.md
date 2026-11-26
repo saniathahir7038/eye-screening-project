@@ -2,6 +2,8 @@
 
 Research workspace for three smartphone-assisted eye-screening modules:
 
+**Evidence collection:** [existing results, charts and 43-item progress tracker](evidence/README.md) (26 November 2026). The collection distinguishes historical results, software replays and measurements still needed.
+
 1. **SmartKC** — keratoconus screening from a Placido-ring eye image.
 2. **DEDector** — dry-eye screening and NIBUT estimation from a Placido-ring eye video.
 3. **Pterygium** — a MobileNetV2 research model and local screening interface for external-eye photographs.

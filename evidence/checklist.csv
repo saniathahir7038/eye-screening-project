@@ -1,0 +1,44 @@
+id,module,requirement,status,evidence_or_next_action
+KC01,Keratoconus,Original Placido photographs,Pending,Local files; eye-media publication permission pending.
+KC02,Keratoconus,Segmented ring images,Pending,Local reports contain masks/crops; public images pending permission.
+KC03,Keratoconus,Detected ring counts,Added,keratoconus/Three-photo-comparison.json
+KC04,Keratoconus,Axial and tangential maps,Added,keratoconus/smartkc-reference-comparison.png; assumed geometry.
+KC05,Keratoconus,Fit RMS and relative residual,Added,keratoconus/Three-photo-comparison.json; saved-mask replay.
+KC06,Keratoconus,Surface-point counts,Added,keratoconus/Three-photo-comparison.json
+KC07,Keratoconus,Pass/Retake quality assessment,Added,keratoconus/Three-photo-comparison.md; two pass / one flagged replay.
+KC08,Keratoconus,Processing time,Partial,Historical phone times included; same-build benchmark missing.
+KC09,Keratoconus,Desktop versus Android maps,Added,keratoconus/smartkc-reference-comparison.csv; rendered-rank comparison only.
+KC10,Keratoconus,Original exported report ZIPs,Pending,"Original ZIPs local; numerical extracts published, media permission pending."
+DE01,Dry eye,Original Placido videos,Pending,Original source local; publication permission pending.
+DE02,Dry eye,Ring segmentation results,Partial,Anchor ring counts included; segmentation images pending permission.
+DE03,Dry eye,Blink timestamps,Added,dry-eye/similarity-0917/report.json; candidate reopening at 1 s.
+DE04,Dry eye,Motion/correlation measurements,Added,dry-eye/similarity-0917/trace.csv
+DE05,Dry eye,Brightness measurements,Added,dry-eye/similarity-0917/trace.csv
+DE06,Dry eye,Ring-signal intervals,Added,dry-eye/results-summary.json; 6.625 s signal interval.
+DE07,Dry eye,Partial/Inconclusive/Usable quality,Partial,Partial and successful-change reports added; full status demonstration pending.
+DE08,Dry eye,With/without brightness safeguard,Added,dry-eye/README.md; historical same-source paired reports.
+DE09,Dry eye,With/without motion compensation,Missing,Controlled same-input on/off comparison has not been recovered.
+DE10,Dry eye,Processing time,Missing,"Existing exports record video duration, not elapsed processing time."
+DE11,Dry eye,Original analysis report ZIPs,Pending,Local originals retained; numerical-only ZIPs supplied separately.
+PT01,Pterygium,Dataset distribution,Added,pterygium/dataset-splits.csv
+PT02,Pterygium,Training/validation accuracy curves,Missing,Historical training history not recovered; do not reconstruct from final accuracy.
+PT03,Pterygium,Training/validation loss curves,Missing,Historical training history not recovered.
+PT04,Pterygium,Accuracy/precision/recall/specificity/F1,Added,pterygium/metrics.csv; exploratory historical splits only.
+PT05,Pterygium,Confusion matrix,Added,pterygium/confusion-matrices.png
+PT06,Pterygium,ROC-AUC curve,Missing,Per-image scores not recovered; final counts are insufficient.
+PT07,Pterygium,Grad-CAM heatmaps,Pending,Implemented; publishable source/heatmap screenshot pair pending.
+PT08,Pterygium,Previous/domain-adapted comparison,Added,pterygium/model-comparison.png; baseline is previous APK model.
+PT09,Pterygium,Clear/blur/dark quality results,Partial,Historical quality-gate counts documented; controlled triplet missing.
+PT10,Pterygium,Model size,Added,pterygium/model-assets.json; measured current file bytes.
+PT11,Pterygium,Inference time,Missing,Same-phone same-build measurement needed.
+APP01,Application,Screenshots of all three modules,Pending,Publication permission and selection pending.
+APP02,Application,Peak RAM by module,Missing,Phone measurement needed.
+APP03,Application,CPU usage (optional),Missing,Optional phone measurement.
+APP04,Application,Offline functionality tests,Partial,Local architecture/source manifest documented; airplane-mode run missing.
+APP05,Application,Quality rejection rates by module,Partial,Convenience-mask and historical gate counts exist; common-cohort study missing.
+APP06,Application,Smartphone specifications,Partial,Device/API from exports; actual RAM and verified processor missing.
+HW01,Hardware,Assembled-device photographs,Pending,Need actual assembled photos and publication permission.
+HW02,Hardware,3D attachment design,Added,../smartkc/hardware/; CAD extents/hash record added.
+HW03,Hardware,Component specifications,Partial,Upstream design specified; actual fitted components not independently verified.
+HW04,Hardware,Individual and total costs,Missing,Actual component and printing costs needed; upstream estimates are not receipts.
+HW05,Hardware,Measured attachment dimensions,Partial,CAD extents available; physical measurements remain missing.

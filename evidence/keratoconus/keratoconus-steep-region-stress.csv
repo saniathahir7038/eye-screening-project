@@ -1,0 +1,7 @@
+shape,condition,shared_tangential_cells,persistent_tangential_cells,result
+sphere,blur,40981,0,complete
+sphere,tilt_gap,35290,0,complete
+sphere,severe_occlusion,20642,0,complete
+bump,blur,40748,4724,complete
+bump,tilt_gap,34946,2707,complete
+bump,severe_occlusion,20656,78,complete

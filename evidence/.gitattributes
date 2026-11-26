@@ -1,0 +1,2 @@
+# Preserve exported bytes and their recorded source hashes on every platform.
+* -text whitespace=cr-at-eol

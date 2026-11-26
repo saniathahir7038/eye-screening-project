@@ -1,0 +1,22 @@
+# Project evidence and progress
+Collected **26 November 2026**, from existing results only. No new model training was performed. This folder documents an experimental prototype, with historical versions and software replays identified explicitly.
+
+- [43-item progress tracker](PROGRESS.md) and [spreadsheet-friendly checklist](checklist.csv)
+- [Keratoconus maps, fit, repeatability and synthetic checks](keratoconus/README.md)
+- [Dry-eye phone traces, signal interval and brightness comparison](dry-eye/README.md)
+- [Pterygium datasets, metrics, confusion matrices and model comparison](pterygium/README.md)
+- [Application/device measurements and remaining tests](overall/README.md)
+- [Hardware design and CAD dimensions](hardware/README.md)
+- [File provenance](provenance.json) and [collection validation](validation.json)
+
+## Interpretation
+Keratoconus results show ring processing and experimental reconstruction under assumed geometry. Dry-eye results show image-signal timing after a candidate blink. Pterygium metrics describe exploratory dataset tests. These are distinct evidence types; they do not establish clinical diagnosis or a common accuracy percentage.
+
+Personal eye photos, videos, app screenshots and complete media-bearing ZIPs remain local pending publication permission. Numeric-only report ZIPs in dry-eye/ are explicitly labelled extracts and do not replace complete reproducibility exports. Files already present in the original repository remain subject to their existing licences.
+
+## Next collection order
+1. Confirm permission for public eye media, then select originals, masks, result screenshots and complete exports.
+2. Recover training histories and per-image predictions if still available; do not retrain merely to fabricate historical curves.
+3. Record one offline demonstration, inference/processing times and peak RAM for each module on one APK/device.
+4. Supply assembled-hardware photos, actual costs and physical dimensions.
+5. Run the missing controlled motion-compensation and clear/blur/dark quality comparisons, recording exact input lists and settings.

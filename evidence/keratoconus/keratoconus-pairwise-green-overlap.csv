@@ -1,0 +1,13 @@
+map,run_a,run_b,shared_grid_cells,green_intersection,green_union,green_overlap_pct
+axial,baseline+report1,baseline+report3,30088,2631,3824,68.8
+axial,baseline+report1,report1+report3,30088,2529,3938,64.22
+axial,baseline+report1,all three,30088,2619,3778,69.32
+axial,baseline+report3,report1+report3,30088,3595,3949,91.04
+axial,baseline+report3,all three,30088,3708,3766,98.46
+axial,report1+report3,all three,30088,3571,3915,91.21
+tangential,baseline+report1,baseline+report3,30088,1454,1855,78.38
+tangential,baseline+report1,report1+report3,30088,1400,1791,78.17
+tangential,baseline+report1,all three,30088,1449,1681,86.2
+tangential,baseline+report3,report1+report3,30088,1445,1785,80.95
+tangential,baseline+report3,all three,30088,1495,1674,89.31
+tangential,report1+report3,all three,30088,1445,1606,89.98

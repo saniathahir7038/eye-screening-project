@@ -1,0 +1,15 @@
+shape,modifier,check,meridians,fit,shared,green,outcome
+sphere,clean,single,360,true,,,complete
+sphere,blur,single,360,true,,,complete
+sphere,tilt_gap,single,360,true,,,complete
+sphere,blur,axial,,true,40981,0,complete
+sphere,blur,tangential,,true,40981,0,complete
+sphere,tilt_gap,axial,,true,35290,0,complete
+sphere,tilt_gap,tangential,,true,35290,0,complete
+bump,clean,single,360,true,,,complete
+bump,blur,single,360,true,,,complete
+bump,tilt_gap,single,360,true,,,complete
+bump,blur,axial,,true,40748,5068,complete
+bump,blur,tangential,,true,40748,4724,complete
+bump,tilt_gap,axial,,true,34946,3620,complete
+bump,tilt_gap,tangential,,true,34946,2707,complete

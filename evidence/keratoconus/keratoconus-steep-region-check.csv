@@ -1,0 +1,16 @@
+case,runs,shared_coverage,persistent_cells,largest_region_cells,centroid_error_mm,nominal_pairwise_iou,distance_sweep_vs_nominal_iou,engineering_result
+sphere-oblique,14,0.867,0,0,,0.107,0.000,unstable region
+sphere-crossed,14,0.848,0,0,,0.000,,unstable region
+sphere-reverse,14,0.842,0,0,,0.398,0.000,unstable region
+weak-oblique,14,0.866,573,566,0.262,0.256,0.510,repeatable region
+weak-reverse,14,0.872,2164,2164,0.327,0.865,0.572,repeatable region
+medium-oblique,14,0.867,1429,1400,0.253,0.327,0.540,repeatable region
+medium-reverse,14,0.865,3157,2760,0.223,0.829,0.539,repeatable region
+strong-oblique,14,0.866,2954,2948,0.121,0.521,0.610,repeatable region
+strong-reverse,14,0.864,4527,3283,0.188,0.821,0.702,repeatable region
+sphere-gap,14,0.859,0,0,,,,no region
+sphere-tilt-gap,14,0.860,0,0,,0.548,0.000,unstable region
+bump-tilt-gap,14,0.858,2439,2059,0.653,0.622,0.508,repeatable region
+bump-severe-missing-coverage,14,0.357,0,0,,,,insufficient coverage
+three-saved-captures-axial,21,0.727,3708,2314,,0.937/0.748/0.763,0.756,repeatable region
+three-saved-captures-tangential,21,0.727,1495,717,,0.737/0.468/0.513,0.735,repeatable region

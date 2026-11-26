@@ -1,0 +1,53 @@
+[
+  {
+    "report": "similarity-0917",
+    "app_version": "0.9.17-ring-similarity-tracking",
+    "result": "EARLY_SIGNAL_CHANGE",
+    "candidate_blink_seconds": 1,
+    "interval_seconds": 6.625,
+    "interval_interpretation": "signal-change interval",
+    "video_duration_seconds": 25.728,
+    "samples": 206,
+    "used_for_interval": 57,
+    "processing_seconds": null,
+    "quality_reason_counts": {
+      "Before post-blink reference": 9,
+      "none": 139,
+      "Ring tracking stopped": 48,
+      "The ring pattern no longer matched the post-blink reference": 10
+    }
+  },
+  {
+    "report": "brightness-guard-094",
+    "app_version": "0.9.4-dry-eye-brightness-check",
+    "result": "PARTIAL_OBSERVATION",
+    "candidate_blink_seconds": 1.5,
+    "interval_seconds": 4,
+    "interval_interpretation": "continuous observation only",
+    "video_duration_seconds": 15.765,
+    "samples": 127,
+    "used_for_interval": 32,
+    "processing_seconds": null,
+    "quality_reason_counts": {
+      "Before post-blink reference": 13,
+      "none": 33,
+      "Image brightness changed substantially": 26,
+      "The ring pattern no longer matched the post-blink reference": 55
+    }
+  },
+  {
+    "report": "before-brightness-guard-093",
+    "app_version": "0.9.3-dry-eye-report",
+    "result": "EARLY_SIGNAL_CHANGE",
+    "candidate_blink_seconds": 1.5,
+    "interval_seconds": 4,
+    "interval_interpretation": "signal-change interval",
+    "video_duration_seconds": 15.765,
+    "samples": 127,
+    "used_for_interval": 36,
+    "processing_seconds": null,
+    "quality_reason_counts": {
+      "not recorded in this schema": 127
+    }
+  }
+]

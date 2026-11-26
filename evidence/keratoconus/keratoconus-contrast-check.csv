@@ -1,0 +1,10 @@
+case,map,runs,shared_pixels,rank_only_green_pixels,green_pixels_with_sufficient_band_support,maximum_all_run_contrast_pct,green_at_1pct,green_at_2pct,green_at_3pct,green_at_5pct,green_at_8pct
+Aligned sphere with missing-ring repeat,Tangential,14,35562,0,0,,0,0,0,0,0
+Tilted sphere with missing-ring repeat,Tangential,14,35625,210,210,4.83,210,170,105,0,0
+Sphere with 2 mm distance error in second capture,Tangential,14,41404,0,0,,0,0,0,0,0
+Known steep region with tilt and missing-ring repeat,Tangential,14,35509,2483,2483,34.214,2483,2483,2483,2481,2439
+Three handheld captures,Axial,21,30088,3708,3708,20.774,3708,3708,3708,3708,3708
+Three handheld captures,Tangential,21,30088,2463,2463,29.486,2413,2314,2205,1905,1495
+Tilted sphere holdout 0.75 degrees,Tangential,14,35597,0,0,,0,0,0,0,0
+Tilted sphere holdout 2.5 degrees,Tangential,14,34945,981,981,6.915,771,446,319,61,0
+Tilted sphere holdout 3.0 degrees,Tangential,14,34287,4916,4916,1474.122,4916,4916,4916,4916,4902

@@ -1,0 +1,8 @@
+scenario,median_reconstructed_D,median_absolute_error_D,angular_p95_minus_p05_at_2mm_D,steepest_5pct_centroid_error_mm,rank_agreement
+sphere,43.268,0.002,0.0,,
+sphere-distance,52.817,9.548,0.001,,
+sphere-tilt,42.784,0.771,1.388,,
+sphere-gap,43.268,0.002,0.0,,
+sphere-tilt-gap,42.77,0.787,1.446,,
+bump,44.402,1.882,23.067,0.13,0.904
+bump-tilt-gap,43.334,1.327,13.19,0.388,0.877

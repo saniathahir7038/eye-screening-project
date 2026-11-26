@@ -1,0 +1,134 @@
+[
+  {
+    "file": "keratoconus/Three-photo-comparison.json",
+    "source_name": "Three-photo-comparison.json",
+    "source_sha256": "aaa1bb2b5d90468a386aab4624ef6124fa4ba511996d08b900137349dd9f452a",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/Three-photo-comparison.md",
+    "source_name": "Three-photo-comparison.md",
+    "source_sha256": "4c329562376a6e2a44fdb99f94d2dd8990cdf781fc88b639bee4559b6a7b3277",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-repeatability.json",
+    "source_name": "keratoconus-repeatability.json",
+    "source_sha256": "a6173c9b72a26d54b64c30fedb6381c75b5999ac00d22f5f8d6cb59921cc30ff",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-repeatability.png",
+    "source_name": "keratoconus-repeatability.png",
+    "source_sha256": "7693962f66d156c6a0eec0cbedd6de8ef1d2b497a0e0a3759690bc4999b1e29b",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-distance-sensitivity.csv",
+    "source_name": "keratoconus-distance-sensitivity.csv",
+    "source_sha256": "0cbabd415ad846ce69ae75b51a51996409c632a653974c04b3695153e3dbc8e0",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-contrast-check.csv",
+    "source_name": "keratoconus-contrast-check.csv",
+    "source_sha256": "2dbad9a8115a3af20909fe6808b14c71690596a1468db44b8e4d23713dab52d6",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-contrast-holdout.csv",
+    "source_name": "keratoconus-contrast-holdout.csv",
+    "source_sha256": "0213a2f6612dfce1f762c2a2069ef15f7b2f3b99a9fea02121a9d19f88a8dc34",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-detector-stress.csv",
+    "source_name": "keratoconus-detector-stress.csv",
+    "source_sha256": "754b61d72f38fb2a39b5c4fdb67d4f460cdcb5674e1787849709b30c10cb3bdf",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-pairwise-green-overlap.csv",
+    "source_name": "keratoconus-pairwise-green-overlap.csv",
+    "source_sha256": "62f3c512880740e83ecf1a11b2cca8a0eb8bd63e2bb76859460e21c23347500e",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-steep-region-check.csv",
+    "source_name": "keratoconus-steep-region-check.csv",
+    "source_sha256": "e5d7e666a3dd11d8bbb848e5804ef0f2be9a07ed352e0befbbb4ee468f115ad4",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/keratoconus-steep-region-stress.csv",
+    "source_name": "keratoconus-steep-region-stress.csv",
+    "source_sha256": "5933ab47c0580680cc194f6816da94750be77e74ab8b51176ffc692a7a3d1c2a",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/smartkc-known-shape-results.csv",
+    "source_name": "smartkc-known-shape-results.csv",
+    "source_sha256": "b70924ce1a323c452ab1156f5f69e3c4350c4d33b41a37ae58f20e3b496a9b1f",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/smartkc-known-shape-test.png",
+    "source_name": "smartkc-known-shape-test.png",
+    "source_sha256": "6471de64349a6b82d09ce48a857e1150b46f62701a9f82809a5d87df6f2de615",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/smartkc-reference-comparison.csv",
+    "source_name": "smartkc-reference-comparison.csv",
+    "source_sha256": "0c03fb4071051fb512cb6c51b7f27a27dc34acdf934258aeb282609b93878978",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/smartkc-reference-comparison.png",
+    "source_name": "smartkc-reference-comparison.png",
+    "source_sha256": "791e5a8702108cb338325915a5c4963ed6400724b16dac7747dfb7885ceb15ee",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "dry-eye/similarity-0917/",
+    "source_name": "dry-eye-analysis-b9a4f69c-89cc-40c8-9663-6383865496c0.zip",
+    "source_sha256": "2f5cccd65e341b3f65b14b5694e79eddc4416960f86c3de12b9a13f2308bf5cb",
+    "operation": "extract report.json, trace.csv and summary.txt only; all eye media excluded"
+  },
+  {
+    "file": "dry-eye/brightness-guard-094/",
+    "source_name": "Dry-eye-phone-report-3a671faa.zip",
+    "source_sha256": "5ab7294ed31af9322d7a7a6f1cb47b0a706b685d6c91728a2d9fa49d3ffa5978",
+    "operation": "extract report.json, trace.csv and summary.txt only; all eye media excluded"
+  },
+  {
+    "file": "dry-eye/before-brightness-guard-093/",
+    "source_name": "Dry-eye-phone-report-905c4c05.zip",
+    "source_sha256": "256d78b865f98bac2b10223a22336272129ee3ee56bf2266d37984f9eb711049",
+    "operation": "extract report.json, trace.csv and summary.txt only; all eye media excluded"
+  },
+  {
+    "file": "dry-eye/desktop-lossless-replay.csv",
+    "source_name": "lossless-replay-result.csv",
+    "source_sha256": "2027dbb8cd594d315f8edd735125b56a664f825752e96b202e3383c4d3678363",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "pterygium/model-manifest.json",
+    "source_name": "manifest.json",
+    "source_sha256": "71e14201a9d13fc5f9a74d8be0f4b90105b9c5085938665ebf9b8656567667f0",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "pterygium/experimental-test-evaluation-2026-10-02.md",
+    "source_name": "experimental-test-evaluation-2026-10-02.md",
+    "source_sha256": "c02ed26bb90d8b6bd63177316f218e3b74f0947d072b2c752ea72383224d670e",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "pterygium/domain-adaptation-experiment-2026-10-02.md",
+    "source_name": "domain-adaptation-experiment-2026-10-02.md",
+    "source_sha256": "7b7f9c2e9bc699f7720a84acd7a1f55574b59eeebb5b9c9a2c42e64a21f9b17f",
+    "operation": "byte-for-byte copy"
+  }
+]

@@ -1,0 +1,7 @@
+dataset,split,pterygium,normal,total
+SLID,training,114,172,286
+SLID,validation,24,37,61
+SLID,testing,25,36,61
+External deduplicated,training,,,101
+External deduplicated,validation,15,19,34
+External deduplicated,testing,14,19,33

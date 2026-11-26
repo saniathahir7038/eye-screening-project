@@ -1,0 +1,71 @@
+{
+  "purpose": "Numerical fit and software consistency comparison; no disease labels or clinical validation",
+  "same_eye_independently_verified": false,
+  "geometry_confirmed": false,
+  "all_source_hashes_unique": true,
+  "captures": [
+    {
+      "photo": 1,
+      "capture_id": null,
+      "source_sha256": "d905e70c0f3603407becc56bf17ed9f6abcdd61c8f748a82a08c59da41be4814",
+      "reported_app_version": "0.1.1-offline-map-test",
+      "reported_elapsed_seconds": 14.27,
+      "reported_rings": 10,
+      "reported_supported_meridians": 194,
+      "selected_attempt": 2,
+      "current_engine_replay": {
+        "photo": 1,
+        "points": 3488,
+        "meridians": 198,
+        "fit_rms_mm": 0.002887496953086,
+        "radius_mm": 3.9379170655041,
+        "relative_fit_error": 0.00073325489213074,
+        "engineering_fit_check_passed": true
+      }
+    },
+    {
+      "photo": 2,
+      "capture_id": "324071eb-ef49-4eb4-8528-656999f4be6b",
+      "source_sha256": "beac900a30b1674944fa96c692f9a0b7fe4f9a38ebb735a92e6613bb8c755fb0",
+      "reported_app_version": "0.9.0-phone-maps",
+      "reported_elapsed_seconds": 10.526,
+      "reported_rings": 10,
+      "reported_supported_meridians": 255,
+      "selected_attempt": 1,
+      "current_engine_replay": {
+        "photo": 2,
+        "points": 4850,
+        "meridians": 255,
+        "fit_rms_mm": 0.01690979801445,
+        "radius_mm": 3.6070426721601,
+        "relative_fit_error": 0.0046879950007143,
+        "engineering_fit_check_passed": true
+      }
+    },
+    {
+      "photo": 3,
+      "capture_id": "99bbb8fb-6f66-4225-9237-ec16d49b4555",
+      "source_sha256": "e7868820b86ce452380eb41900948ae5b1919dbf114b4c2feff3758043a8189c",
+      "reported_app_version": "0.9.0-phone-maps",
+      "reported_elapsed_seconds": 19.516,
+      "reported_rings": 8,
+      "reported_supported_meridians": 228,
+      "selected_attempt": 4,
+      "current_engine_replay": {
+        "photo": 3,
+        "points": 3559,
+        "meridians": 228,
+        "fit_rms_mm": 0.11154611208377,
+        "radius_mm": 4.7087893336194,
+        "relative_fit_error": 0.023688915383698,
+        "engineering_fit_check_passed": false
+      }
+    }
+  ],
+  "engineering_fit_check": {
+    "relative_rms_limit": 0.01,
+    "condition_limit": 1000000000.0,
+    "clinically_validated": false
+  },
+  "conclusion": "First two saved masks pass this engineering fit check; third is flagged for high disagreement. More ring directions alone do not establish an accurate map. Acquisition geometry and tracking remain unresolved."
+}

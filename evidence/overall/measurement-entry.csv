@@ -1,0 +1,4 @@
+module,apk_version,device,android_version,input_id,input_sha256,analysis_elapsed_ms,peak_ram_mb,ram_measurement_method,cpu_percent,airplane_mode,result_status,notes
+Keratoconus,,,,,,,,,,,,Not measured
+Dry eye,,,,,,,,,,,,Not measured
+Pterygium,,,,,,,,,,,,Not measured

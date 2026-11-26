@@ -1,0 +1,45 @@
+{
+  "captures": [
+    "baseline",
+    "report1",
+    "report3"
+  ],
+  "distance_offsets_mm": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "runs": 21,
+  "method": "Rank pixels within the area valid in every run on the normalised grid.",
+  "steepest_fraction": 0.2,
+  "maps": {
+    "axial": {
+      "supported_in_any_run": 39939,
+      "supported_in_every_run": 30088,
+      "steep_in_every_run": 3708,
+      "steep_in_some_runs": 5087,
+      "steep_in_no_runs": 21293,
+      "cutoff_check_persistent_pixels": {
+        "top_10_percent": 1088,
+        "top_20_percent": 3708,
+        "top_30_percent": 5470
+      }
+    },
+    "tangential": {
+      "supported_in_any_run": 39939,
+      "supported_in_every_run": 30088,
+      "steep_in_every_run": 2463,
+      "steep_in_some_runs": 8745,
+      "steep_in_no_runs": 18880,
+      "cutoff_check_persistent_pixels": {
+        "top_10_percent": 1233,
+        "top_20_percent": 2463,
+        "top_30_percent": 4541
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "diffuser.stl",
+    "source": "smartkc/hardware/diffuser.stl",
+    "sha256": "b0693cca4b87745ad501262a5f60120480b1beb1d9fdbc07e994da2eae99e7d4",
+    "cad_axis_extents": [
+      33.81034851074219,
+      33.81776428222656,
+      69.0
+    ],
+    "unit": "STL has no intrinsic units; SmartKC design convention is millimetres",
+    "physical_measurement": false
+  },
+  {
+    "file": "placido_base.stl",
+    "source": "smartkc/hardware/placido_base.stl",
+    "sha256": "9f754bce1b9a2bb5b8e68f43502f5caaf0b208e85196f18c0a5fed1618a98ad9",
+    "cad_axis_extents": [
+      74.90714263916016,
+      114.03182983398438,
+      18.739931106567383
+    ],
+    "unit": "STL has no intrinsic units; SmartKC design convention is millimetres",
+    "physical_measurement": false
+  },
+  {
+    "file": "placido_head.stl",
+    "source": "smartkc/hardware/placido_head.stl",
+    "sha256": "c138f683d260602cc55b04d794329112d3678eaeb82ec0ab9f23e0c51e94fffe",
+    "cad_axis_extents": [
+      69.98912811279297,
+      69.98516464233398,
+      78.90060710906982
+    ],
+    "unit": "STL has no intrinsic units; SmartKC design convention is millimetres",
+    "physical_measurement": false
+  }
+]

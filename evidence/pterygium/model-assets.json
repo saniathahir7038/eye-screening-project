@@ -1,0 +1,12 @@
+[
+  {
+    "file": "pterygium_gradcam.bin",
+    "bytes": 25616,
+    "sha256": "09b56fd2080160c6e6e205211cae5bcf8fef4ec8dc0e6be610785c32a5a59b81"
+  },
+  {
+    "file": "pterygium_model.tflite",
+    "bytes": 8875504,
+    "sha256": "5ac8629dc1f5a0c8a067560a6e8ecd88436aaa30abbcb5c13cb1b6e59523add3"
+  }
+]

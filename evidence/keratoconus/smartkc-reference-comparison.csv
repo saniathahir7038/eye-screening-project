@@ -1,0 +1,9 @@
+example,map,shared_grid_cells,spearman_rank_agreement,upper_band_overlap_iou,reference_upper_band_fraction_with_ties,reference_render_radius_px
+kc_left,Axial,39926,0.9530,0.8513,0.2092,145.99
+kc_left,Tangential,39824,0.8453,0.5732,0.2196,145.49
+kc_right,Axial,39881,0.9658,0.6619,0.3022,151.99
+kc_right,Tangential,39847,0.9001,0.6731,0.2894,151.49
+nokc_left,Axial,40180,0.7541,0.3508,0.5646,169.99
+nokc_left,Tangential,40158,0.7714,0.4247,0.3465,169.49
+nokc_right,Axial,39680,0.8560,0.5696,0.3419,185.99
+nokc_right,Tangential,39749,0.8295,0.5336,0.3456,185.49
