@@ -7,9 +7,9 @@
   "processor_verified": "Qualcomm Snapdragon 870, octa-core (displayed in supplied device-settings screenshot)",
   "peak_ram_by_module": null,
   "cpu_by_module": null,
-  "airplane_mode_test_recorded": false,
+  "airplane_mode_test_recorded": true,
   "source_manifest_internet_permission": false,
-  "notes": "The source AndroidManifest.xml has no INTERNET permission. A pterygium result screenshot with Airplane mode visible is recorded; start-to-finish execution and Wi-Fi state are not independently verified. Keratoconus and dry-eye offline demonstrations remain pending. Video duration is not processing time.",
+  "notes": "The source AndroidManifest.xml has no INTERNET permission. Airplane-mode demonstration screenshots are recorded for all three modules, with active processing shown for keratoconus and dry eye. This is not instrumented network verification or a latency benchmark. Video duration and screenshot time gaps are not processing time.",
   "latest_dry_eye_report_path": "dry-eye/phone-review-0918/report.json",
   "model_reported": "LE2101",
   "android_version_reported": "14",
@@ -30,7 +30,10 @@
   },
   "measurement_note": "These are device-settings specifications, not measured inference performance. RAM capacity is not peak app RAM usage. Android 14 shown here agrees with API 34 in the phone export.",
   "airplane_mode_result_screenshots_recorded": [
-    "pterygium"
+    "pterygium",
+    "keratoconus",
+    "dry-eye"
   ],
-  "offline_three_module_demonstration_complete": false
+  "offline_three_module_demonstration_complete": true,
+  "offline_test_evidence_scope": "User-assisted screenshots: pterygium final state; keratoconus/dry-eye processing and result states. Wi-Fi isolation and continuous execution were not independently recorded."
 }

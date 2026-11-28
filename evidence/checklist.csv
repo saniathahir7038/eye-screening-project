@@ -1,6 +1,6 @@
 id,module,requirement,status,evidence_or_next_action
 KC01,Keratoconus,Original Placido photographs,Partial,keratoconus/screenshots/README.md shows the capture-review image; full-resolution original photograph still pending.
-KC02,Keratoconus,Segmented ring images,Pending,Capture-review photo and coverage text added; no separate segmentation mask/coloured overlay in this batch.
+KC02,Keratoconus,Segmented ring images,Added,overall/offline-tests/keratoconus-processing-airplane.jpg: coloured ring overlay during processing. Raw label mask is not supplied.
 KC03,Keratoconus,Detected ring counts,Added,keratoconus/Three-photo-comparison.json
 KC04,Keratoconus,Axial and tangential maps,Added,Reference comparison and keratoconus/screenshots/README.md phone maps; assumed geometry.
 KC05,Keratoconus,Fit RMS and relative residual,Added,keratoconus/Three-photo-comparison.json; saved-mask replay.
@@ -34,7 +34,7 @@ PT11,Pterygium,Inference time,Missing,Same-phone same-build measurement needed.
 APP01,Application,Screenshots of all three modules,Added,"Pterygium, keratoconus and dry-eye screenshot sets added (3/3 modules); dry-eye symptom summary included."
 APP02,Application,Peak RAM by module,Missing,Phone measurement needed.
 APP03,Application,CPU usage (optional),Missing,Optional phone measurement.
-APP04,Application,Offline functionality tests,Partial,overall/offline-tests/README.md: pterygium result with Airplane mode visible; rerun steps/Wi-Fi unobserved. KC/dry-eye offline evidence pending.
+APP04,Application,Offline functionality tests,Added,"overall/offline-tests/README.md: all three Airplane-mode screenshot demonstrations, with processing/result states for KC/dry eye; not instrumented network verification."
 APP05,Application,Quality rejection rates by module,Partial,Convenience-mask and historical gate counts exist; common-cohort study missing.
 APP06,Application,Smartphone specifications,Added,"overall/device-specifications.jpg and device-and-build.json: OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14."
 HW01,Hardware,Assembled-device photographs,Pending,Need actual assembled photos and publication permission.

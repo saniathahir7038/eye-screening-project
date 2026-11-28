@@ -1,6 +1,6 @@
 {
   "received_date": "2026-11-28",
-  "scope": "Screenshot-based offline demonstration evidence; not instrumented network or execution verification",
+  "scope": "User-assisted screenshot demonstration for all three modules with Airplane mode visible; not an instrumented network-isolation test",
   "publication_permission_scope": "All three module offline-test screenshots in this collection",
   "pterygium": {
     "status": "Airplane-mode result screenshot received",
@@ -25,10 +25,47 @@
     "clinical_label_confirmed": false
   },
   "keratoconus": {
-    "status": "Pending offline rerun evidence"
+    "status": "Processing and map-result screenshots received",
+    "processing_screenshot": "keratoconus-processing-airplane.jpg",
+    "result_screenshot": "keratoconus-maps-airplane.jpg",
+    "airplane_mode_icon_visible_in_both": true,
+    "processing_text": "Reading rings (grayscale, attempt 1)...",
+    "coloured_ring_overlay_visible": true,
+    "raw_segmentation_label_mask_provided": false,
+    "result": "Experimental axial map and partial tangential map visible; assumed distances",
+    "fresh_processing_state_visible": true,
+    "continuous_start_to_finish_recording": false,
+    "wifi_off_independently_verified": false,
+    "app_version_visible": false,
+    "screenshot_times_displayed": [
+      "6:05",
+      "6:06"
+    ],
+    "measured_processing_seconds": null,
+    "source_capture_id_visible": false
   },
   "dry_eye": {
-    "status": "Pending offline rerun evidence"
+    "status": "Processing and result screenshots received",
+    "processing_screenshot": "dry-eye-processing-airplane.jpg",
+    "result_screenshot": "dry-eye-result-airplane.jpg",
+    "airplane_mode_icon_visible_in_both": true,
+    "processing_text": "Following the reflected rings and checking the usable video after a blink...",
+    "result": "Ring-signal change - cause unconfirmed",
+    "interval_seconds_displayed": 6.63,
+    "candidate_blink_seconds_displayed": 1.0,
+    "fresh_processing_state_visible": true,
+    "continuous_start_to_finish_recording": false,
+    "wifi_off_independently_verified": false,
+    "app_version_visible": false,
+    "screenshot_times_displayed": [
+      "6:06",
+      "6:08"
+    ],
+    "measured_processing_seconds": null,
+    "original_video_provided_in_batch": false
   },
-  "all_three_module_offline_tests_complete": false
+  "all_three_module_offline_tests_complete": true,
+  "completion_definition": "The requested user-assisted Airplane-mode screenshot demonstration is collected for all three modules. This does not establish instrumented isolation or every possible input path.",
+  "instrumented_network_verification_complete": false,
+  "screenshot_time_gaps_are_processing_benchmarks": false
 }

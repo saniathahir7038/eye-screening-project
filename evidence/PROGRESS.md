@@ -1,13 +1,13 @@
 # Evidence progress — 28 November 2026
 
-**Added: 21**, **Partial: 9**, **Pending: 4**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 23**, **Partial: 8**, **Pending: 3**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
 Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
 
 | ID | Module | Evidence requested | Status | Evidence / next action |
 |---|---|---|---|---|
 | KC01 | Keratoconus | Original Placido photographs | Partial | keratoconus/screenshots/README.md shows the capture-review image; full-resolution original photograph still pending. |
-| KC02 | Keratoconus | Segmented ring images | Pending | Capture-review photo and coverage text added; no separate segmentation mask/coloured overlay in this batch. |
+| KC02 | Keratoconus | Segmented ring images | Added | overall/offline-tests/keratoconus-processing-airplane.jpg: coloured ring overlay during processing. Raw label mask is not supplied. |
 | KC03 | Keratoconus | Detected ring counts | Added | keratoconus/Three-photo-comparison.json |
 | KC04 | Keratoconus | Axial and tangential maps | Added | Reference comparison and keratoconus/screenshots/README.md phone maps; assumed geometry. |
 | KC05 | Keratoconus | Fit RMS and relative residual | Added | keratoconus/Three-photo-comparison.json; saved-mask replay. |
@@ -41,7 +41,7 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | APP01 | Application | Screenshots of all three modules | Added | Pterygium, keratoconus and dry-eye screenshot sets added (3/3 modules); dry-eye symptom summary included. |
 | APP02 | Application | Peak RAM by module | Missing | Phone measurement needed. |
 | APP03 | Application | CPU usage (optional) | Missing | Optional phone measurement. |
-| APP04 | Application | Offline functionality tests | Partial | overall/offline-tests/README.md: pterygium result with Airplane mode visible; rerun steps/Wi-Fi unobserved. KC/dry-eye offline evidence pending. |
+| APP04 | Application | Offline functionality tests | Added | overall/offline-tests/README.md: all three Airplane-mode screenshot demonstrations, with processing/result states for KC/dry eye; not instrumented network verification. |
 | APP05 | Application | Quality rejection rates by module | Partial | Convenience-mask and historical gate counts exist; common-cohort study missing. |
 | APP06 | Application | Smartphone specifications | Added | overall/device-specifications.jpg and device-and-build.json: OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14. |
 | HW01 | Hardware | Assembled-device photographs | Pending | Need actual assembled photos and publication permission. |
@@ -57,10 +57,10 @@ Paper work remains paused. Screenshot collection is complete for all three modul
 ### Collection order
 
 1. Pterygium result and heatmap pairs: **received and added (4/4)**.
-2. Keratoconus capture review, axial/tangential maps and repeatability: **received and added (4/4)**. Original photo and true segmentation mask remain pending.
+2. Keratoconus capture review, axial/tangential maps and repeatability: **received and added (4/4)**. A coloured ring-processing overlay is now added; original photo and raw label mask remain pending.
 3. Dry-eye preview/result, symptom summary and complete analysis ZIP: **received and added**. Original video and separate segmentation-label output remain pending.
-4. Phone specifications: **received and added** (OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14). Pterygium Airplane-mode result screenshot **received and added**; APP04 remains Partial. **Next: keratoconus and dry-eye offline reruns**, then performance measurements.
-5. Assembled hardware photographs, physical dimensions and actual costs.
+4. Phone specifications: **received and added** (OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14). Airplane-mode screenshots are now **received for all three modules**; keratoconus and dry eye include processing and result states. APP04 is Added for this scoped demonstration. KC02 is Added for the coloured ring overlay. Performance measurements remain outstanding.
+5. **Next: assembled hardware photographs**, then physical dimensions and actual costs. The photos should show the real current setup, including a handheld arrangement if no fixed mount is used.
 6. Recover missing training histories/prediction scores and run the remaining controlled comparisons where feasible.
 
 ### Open software issues

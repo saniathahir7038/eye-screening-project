@@ -275,5 +275,37 @@
     "operation": "byte-for-byte copy",
     "publication_permission_confirmed": true,
     "publication_authorization_basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
+  },
+  {
+    "file": "overall/offline-tests/keratoconus-processing-airplane.jpg",
+    "source_name": "Screenshot_2026-11-28-18-05-50-56_9406dc7ee9bb90de385bdf0b31381531.jpg",
+    "source_sha256": "1aff0d12a884639b6e8caab7ea56d34b949c22789ef0946203c9f5f9ed2fb90f",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "publication_authorization_basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
+  },
+  {
+    "file": "overall/offline-tests/keratoconus-maps-airplane.jpg",
+    "source_name": "Screenshot_2026-11-28-18-06-08-71_9406dc7ee9bb90de385bdf0b31381531.jpg",
+    "source_sha256": "bff19ea495e506bbb31a5a9a800b7cb68ef31edfb68ebe838d4a165d235739e4",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "publication_authorization_basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
+  },
+  {
+    "file": "overall/offline-tests/dry-eye-processing-airplane.jpg",
+    "source_name": "Screenshot_2026-11-28-18-06-41-14_9406dc7ee9bb90de385bdf0b31381531.jpg",
+    "source_sha256": "baedfdf72277237c1c35d1e6a34aee1302d14bdc72fe7991d18c95793c887f57",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "publication_authorization_basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
+  },
+  {
+    "file": "overall/offline-tests/dry-eye-result-airplane.jpg",
+    "source_name": "Screenshot_2026-11-28-18-08-03-11_9406dc7ee9bb90de385bdf0b31381531.jpg",
+    "source_sha256": "31af624993fbd442fa7104be9eb51f144c7e1123c7fa54115fc09e6cb534ad89",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "publication_authorization_basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
   }
 ]

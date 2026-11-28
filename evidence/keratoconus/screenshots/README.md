@@ -28,4 +28,4 @@ The short capture IDs are 301a18e0, 68adf936 and 76890cd2. The percentages agree
 
 **Different coverage measures:** 96.1% concerns directions in the displayed capture review; 72.7% concerns shared map support across repeated reconstructions. They are not interchangeable or measures of diagnostic accuracy.
 
-[Machine-readable displayed values](displayed-results.json) retain the screenshot scope and limitations. Remaining evidence: full-resolution original photo(s), a true segmentation mask/overlay, and source-linked original report ZIPs.
+[Machine-readable displayed values](displayed-results.json) retain the screenshot scope and limitations. A subsequent [offline-test screenshot](../../overall/offline-tests/README.md) now provides a coloured ring overlay during active processing. Remaining evidence includes full-resolution original photo(s), raw numerical label masks and source-linked original report ZIPs.
