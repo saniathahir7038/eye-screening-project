@@ -130,5 +130,41 @@
     "source_name": "domain-adaptation-experiment-2026-10-02.md",
     "source_sha256": "7b7f9c2e9bc699f7720a84acd7a1f55574b59eeebb5b9c9a2c42e64a21f9b17f",
     "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "pterygium/screenshots/suspected-result.jpg",
+    "source_name": "paper.ptg.yes.jpg",
+    "source_sha256": "653696bc1478c8be8e3438535effb9ed207d85c58d7c527ea91fcc97c6cea7b2",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "source_attribution_status": "Pending user-provided source"
+  },
+  {
+    "file": "pterygium/screenshots/suspected-heatmap.jpg",
+    "source_name": "paper.ptghm.yes.jpg",
+    "source_sha256": "3765fcf394aa84b0227ed9291a6fa7e5fc72d1383b9eb0adb5af9f07e0d1f47d",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "source_attribution_status": "Pending user-provided source"
+  },
+  {
+    "file": "pterygium/screenshots/own-eye-result.jpg",
+    "source_name": "paper.ptg.no.jpg",
+    "source_sha256": "752e4982aa4d517ccb4feb65bfc04e6f21317a0fab9e7ea90130ef6a70a0b1c6",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "source_attribution_status": "User-described own-eye demonstration; no clinician-confirmed negative label"
+  },
+  {
+    "file": "pterygium/screenshots/own-eye-heatmap.jpg",
+    "source_name": "paper.ptghm.no.jpg",
+    "source_sha256": "bdae51b593c3be7c88e1eb2c375dfe33d4c262d9228594aca1c83b74bd2228df",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "source_attribution_status": "User-described own-eye demonstration; no clinician-confirmed negative label"
   }
 ]

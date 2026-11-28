@@ -51,7 +51,17 @@ for p in ROOT.rglob('*.md'):
             if (p.parent/target).resolve() == (ROOT/'validation.json').resolve():
                 continue  # This report is written after all input checks pass.
             check((p.parent/target.split('#')[0]).exists(), 'Markdown link resolves: '+p.relative_to(ROOT).as_posix()+' -> '+target)
-check(not any(p.suffix.lower() in {'.jpg', '.jpeg', '.mp4', '.bin', '.apk'} for p in ROOT.rglob('*') if p.is_file()), 'No original eye photos, videos, binary crops or APKs added')
-result = {'date': '2026-11-26', 'scope': 'Evidence integrity only; not clinical validation or a new model evaluation', 'checklist_items': len(rows), 'status_counts': dict(collections.Counter(r['status'] for r in rows)), 'checks_passed': len(checks), 'checks': checks}
+approved = json.loads((ROOT/'approved-media.json').read_text(encoding='utf-8'))
+check(approved['permission']['public_repository_publication_confirmed_by_user'] is True, 'Public screenshot publication permission recorded')
+approved_paths = set()
+for record in approved['screenshots']:
+    p = (ROOT/record['file']).resolve()
+    check(p.is_relative_to(ROOT.resolve()) and p.is_file(), 'Approved screenshot path: '+record['file'])
+    check(record['publication_permission_confirmed'] is True and hashlib.sha256(p.read_bytes()).hexdigest() == record['sha256'], 'Approved screenshot permission and hash: '+record['file'])
+    approved_paths.add(p)
+restricted = [p for p in ROOT.rglob('*') if p.is_file() and p.suffix.lower() in {'.jpg', '.jpeg', '.mp4', '.bin', '.apk'}]
+check(all(p.resolve() in approved_paths for p in restricted), 'Only individually approved eye screenshots present; no other restricted media')
+check(len(approved_paths) == 4, 'Four approved screenshots represent two demonstrations')
+result = {'date': '2026-11-28', 'scope': 'Evidence integrity only; not clinical validation or a new model evaluation', 'checklist_items': len(rows), 'status_counts': dict(collections.Counter(r['status'] for r in rows)), 'checks_passed': len(checks), 'checks': checks}
 (ROOT/'validation.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
 print(json.dumps({k:v for k,v in result.items() if k != 'checks'}, indent=2))

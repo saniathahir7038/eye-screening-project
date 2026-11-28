@@ -1,0 +1,54 @@
+{
+  "received_date": "2026-11-28",
+  "permission": {
+    "public_repository_publication_confirmed_by_user": true,
+    "confirmation_date": "2026-11-28",
+    "scope": "All four supplied screenshots",
+    "positive_example_source": "User will provide; attribution pending"
+  },
+  "interpretation": "Two user-supplied demonstration inputs, not four independent cases; clinical ground truth and training/test membership are not established.",
+  "app_version": "Not visible in supplied screenshots",
+  "device": "User previously identified OnePlus 9R; not independently established by these cropped screenshots",
+  "screenshots": [
+    {
+      "file": "pterygium/screenshots/suspected-result.jpg",
+      "source_name": "paper.ptg.yes.jpg",
+      "sha256": "653696bc1478c8be8e3438535effb9ed207d85c58d7c527ea91fcc97c6cea7b2",
+      "bytes": 720616,
+      "example": "example-A",
+      "view": "result",
+      "publication_permission_confirmed": true,
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "pterygium/screenshots/suspected-heatmap.jpg",
+      "source_name": "paper.ptghm.yes.jpg",
+      "sha256": "3765fcf394aa84b0227ed9291a6fa7e5fc72d1383b9eb0adb5af9f07e0d1f47d",
+      "bytes": 763203,
+      "example": "example-A",
+      "view": "heatmap",
+      "publication_permission_confirmed": true,
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "pterygium/screenshots/own-eye-result.jpg",
+      "source_name": "paper.ptg.no.jpg",
+      "sha256": "752e4982aa4d517ccb4feb65bfc04e6f21317a0fab9e7ea90130ef6a70a0b1c6",
+      "bytes": 700614,
+      "example": "example-B",
+      "view": "result",
+      "publication_permission_confirmed": true,
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "pterygium/screenshots/own-eye-heatmap.jpg",
+      "source_name": "paper.ptghm.no.jpg",
+      "sha256": "bdae51b593c3be7c88e1eb2c375dfe33d4c262d9228594aca1c83b74bd2228df",
+      "bytes": 757114,
+      "example": "example-B",
+      "view": "heatmap",
+      "publication_permission_confirmed": true,
+      "original_bytes_preserved": true
+    }
+  ]
+}

@@ -10,6 +10,6 @@ The domain-adapted model obtains 60/61 correct on the reused SLID split, but 24/
 
 On the external 33-image partition, the Android quality checks would reject 21 images (63.6%). The 12 eligible images give TP=5, TN=4, FP=3, FN=0 in the recorded preprocessing replay. This is a historical Python replay of app checks, not an end-to-end phone evaluation. On the 61 SLID images, all pass the recorded technical checks.
 
-Original training/validation history and per-image prediction files were not recovered in the current inventory. Consequently accuracy/loss training curves and an ROC curve are left missing. A single operating-point confusion matrix cannot reconstruct an ROC curve. Grad-CAM exists in the app, but a publishable screenshot pair remains pending. Heatmaps show score-influencing regions, not lesion boundaries.
+Original training/validation history and per-image prediction files were not recovered in the current inventory. Consequently accuracy/loss training curves and an ROC curve are left missing. A single operating-point confusion matrix cannot reconstruct an ROC curve. [Four approved result/Grad-CAM screenshots](screenshots/README.md) now demonstrate two supplied inputs; their clinical labels are not independently verified, and example A source attribution is pending. Heatmaps show score-influencing regions, not lesion boundaries.
 
 Model size is measured from the current repository asset; inference latency and peak RAM on the phone have not been measured here.

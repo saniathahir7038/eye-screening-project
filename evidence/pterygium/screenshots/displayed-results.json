@@ -1,0 +1,37 @@
+{
+  "source": "Manual transcription of the user-supplied screenshots; no new inference or diagnostic validation",
+  "examples": [
+    {
+      "example": "example-A",
+      "user_description": "Pterygium example; source pending",
+      "clinical_label_verified": false,
+      "result": "Suspected pterygium; professional eye examination recommended",
+      "model_score": 0.361,
+      "decision_threshold_displayed": 0.168,
+      "input_width_displayed": 1024,
+      "input_height_displayed": 1024,
+      "brightness_displayed": 113.5,
+      "contrast_displayed": 53.9,
+      "sharpness_displayed": 886.1,
+      "technical_quality_displayed": "passed; eye framing needs visual review",
+      "framing_displayed": "Full photo used",
+      "result_and_heatmap_values_match": true
+    },
+    {
+      "example": "example-B",
+      "user_description": "Own-eye demonstration; not a clinically confirmed normal case",
+      "clinical_label_verified": false,
+      "result": "No visible pterygium pattern",
+      "model_score": 0.062,
+      "decision_threshold_displayed": 0.168,
+      "input_width_displayed": 1082,
+      "input_height_displayed": 1442,
+      "brightness_displayed": 112.7,
+      "contrast_displayed": 59.2,
+      "sharpness_displayed": 2730.5,
+      "technical_quality_displayed": "passed; eye framing needs visual review",
+      "framing_displayed": "Full photo used",
+      "result_and_heatmap_values_match": true
+    }
+  ]
+}

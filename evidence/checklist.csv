@@ -26,12 +26,12 @@ PT03,Pterygium,Training/validation loss curves,Missing,Historical training histo
 PT04,Pterygium,Accuracy/precision/recall/specificity/F1,Added,pterygium/metrics.csv; exploratory historical splits only.
 PT05,Pterygium,Confusion matrix,Added,pterygium/confusion-matrices.png
 PT06,Pterygium,ROC-AUC curve,Missing,Per-image scores not recovered; final counts are insufficient.
-PT07,Pterygium,Grad-CAM heatmaps,Pending,Implemented; publishable source/heatmap screenshot pair pending.
+PT07,Pterygium,Grad-CAM heatmaps,Added,"pterygium/screenshots/README.md; four approved screenshots, two demonstrations; example-image attribution pending."
 PT08,Pterygium,Previous/domain-adapted comparison,Added,pterygium/model-comparison.png; baseline is previous APK model.
 PT09,Pterygium,Clear/blur/dark quality results,Partial,Historical quality-gate counts documented; controlled triplet missing.
 PT10,Pterygium,Model size,Added,pterygium/model-assets.json; measured current file bytes.
 PT11,Pterygium,Inference time,Missing,Same-phone same-build measurement needed.
-APP01,Application,Screenshots of all three modules,Pending,Publication permission and selection pending.
+APP01,Application,Screenshots of all three modules,Partial,Pterygium result/heatmap pairs added. Keratoconus and dry-eye screenshot sets remain pending.
 APP02,Application,Peak RAM by module,Missing,Phone measurement needed.
 APP03,Application,CPU usage (optional),Missing,Optional phone measurement.
 APP04,Application,Offline functionality tests,Partial,Local architecture/source manifest documented; airplane-mode run missing.

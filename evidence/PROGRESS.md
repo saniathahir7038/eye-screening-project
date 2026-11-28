@@ -1,6 +1,6 @@
-# Evidence progress — 26 November 2026
+# Evidence progress — 28 November 2026
 
-**Pending: 8**, **Added: 17**, **Partial: 9**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 18**, **Partial: 10**, **Pending: 6**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
 Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
 
@@ -33,12 +33,12 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | PT04 | Pterygium | Accuracy/precision/recall/specificity/F1 | Added | pterygium/metrics.csv; exploratory historical splits only. |
 | PT05 | Pterygium | Confusion matrix | Added | pterygium/confusion-matrices.png |
 | PT06 | Pterygium | ROC-AUC curve | Missing | Per-image scores not recovered; final counts are insufficient. |
-| PT07 | Pterygium | Grad-CAM heatmaps | Pending | Implemented; publishable source/heatmap screenshot pair pending. |
+| PT07 | Pterygium | Grad-CAM heatmaps | Added | pterygium/screenshots/README.md; four approved screenshots, two demonstrations; example-image attribution pending. |
 | PT08 | Pterygium | Previous/domain-adapted comparison | Added | pterygium/model-comparison.png; baseline is previous APK model. |
 | PT09 | Pterygium | Clear/blur/dark quality results | Partial | Historical quality-gate counts documented; controlled triplet missing. |
 | PT10 | Pterygium | Model size | Added | pterygium/model-assets.json; measured current file bytes. |
 | PT11 | Pterygium | Inference time | Missing | Same-phone same-build measurement needed. |
-| APP01 | Application | Screenshots of all three modules | Pending | Publication permission and selection pending. |
+| APP01 | Application | Screenshots of all three modules | Partial | Pterygium result/heatmap pairs added. Keratoconus and dry-eye screenshot sets remain pending. |
 | APP02 | Application | Peak RAM by module | Missing | Phone measurement needed. |
 | APP03 | Application | CPU usage (optional) | Missing | Optional phone measurement. |
 | APP04 | Application | Offline functionality tests | Partial | Local architecture/source manifest documented; airplane-mode run missing. |
@@ -49,3 +49,20 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | HW03 | Hardware | Component specifications | Partial | Upstream design specified; actual fitted components not independently verified. |
 | HW04 | Hardware | Individual and total costs | Missing | Actual component and printing costs needed; upstream estimates are not receipts. |
 | HW05 | Hardware | Measured attachment dimensions | Partial | CAD extents available; physical measurements remain missing. |
+
+## Current collection session
+
+Paper work is paused. Four pterygium screenshots were received, reviewed and approved for public publication on 28 November 2026. PT07 is Added; APP01 is Partial because the other two module screenshot sets are still missing. The pterygium example's source/credit is pending. Own-eye screenshots are demonstration inputs with no verified clinical label. No independent accuracy sample has been added to the historic metrics.
+
+### Collection order
+
+1. Pterygium result and heatmap pairs: **received and added**. Source/credit for example A remains pending.
+2. Next: keratoconus input/ring overlay, axial map, tangential map and repeatability-summary screenshots. Use saved successful captures; no new capture is required for this demonstration step.
+3. Dry-eye video-result/quality screenshots and source-linked exported analysis report.
+4. Phone specifications, offline demonstration and performance measurements.
+5. Assembled hardware photographs, physical dimensions and actual costs.
+6. Recover missing training histories and prediction scores, and run the remaining controlled comparisons where feasible.
+
+### Open software issue
+
+The user reports that selecting built-in pterygium samples exits the module to the home screen. This is untriaged and not independently reproduced. No sample-path pass is claimed. See [known issues](overall/KNOWN-ISSUES.md).
