@@ -339,5 +339,47 @@
     "operation": "byte-for-byte copy",
     "publication_permission_confirmed": true,
     "publication_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible."
+  },
+  {
+    "file": "dry-eye/original-video/dryeyesproof2.mp4",
+    "source_name": "dryeyesproof2.mp4",
+    "source_sha256": "c69a4a29b0a4be28d481375585f8723c6302b2464a0be4df41a4be5003181970",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/originals/proof1.jpg",
+    "source_name": "proof1.jpg",
+    "source_sha256": "e32739dd98f46f0167fde53f07d4f39e7cdf2e8690ad25a65e60cf9284e15d52",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/phone-exports/report1/original-report.zip",
+    "source_name": "report1.zip",
+    "source_sha256": "03605c88a7106bf6197b4ab3c5685dba03491e28c8bd31e03bd10517e6d6348e",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/originals/proof2.jpg",
+    "source_name": "proof2.jpg",
+    "source_sha256": "9eda6e3fc0afad6b3a3791211067d0fc66041d51b411fc5e6442b01f71294139",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/phone-exports/report2/original-report.zip",
+    "source_name": "report2_.zip",
+    "source_sha256": "a9d6a37c0a707c8003b748a3fdd034b244684e2c8071852156865895c608d46a",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/originals/proof3.jpg",
+    "source_name": "proof3.jpg",
+    "source_sha256": "860df4b809b3f2b0201fda0a0969bfd0525aa7b2f81e44a931158e9bc06e2e79",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "file": "keratoconus/phone-exports/report3/original-report.zip",
+    "source_name": "report3.zip",
+    "source_sha256": "b630180e72fe3c25cca493a2ac59f64d86e609444c9310335ee44fed36ae6b27",
+    "operation": "byte-for-byte copy"
   }
 ]

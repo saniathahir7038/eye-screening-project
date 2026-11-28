@@ -1,12 +1,12 @@
 # Evidence progress â€” 28 November 2026
 
-**Added: 25**, **Partial: 8**, **Pending: 2**, **Missing: 8**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 28**, **Partial: 7**, **Pending: 0**, **Missing: 8**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
 Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
 
 | ID | Module | Evidence requested | Status | Evidence / next action |
 |---|---|---|---|---|
-| KC01 | Keratoconus | Original Placido photographs | Partial | keratoconus/screenshots/README.md shows the capture-review image; full-resolution original photograph still pending. |
+| KC01 | Keratoconus | Original Placido photographs | Added | keratoconus/originals/README.md: three supplied full-resolution photos. Exact pairing to supplied reports is not byte-verified. |
 | KC02 | Keratoconus | Segmented ring images | Added | overall/offline-tests/keratoconus-processing-airplane.jpg: coloured ring overlay during processing. Raw label mask is not supplied. |
 | KC03 | Keratoconus | Detected ring counts | Added | keratoconus/Three-photo-comparison.json |
 | KC04 | Keratoconus | Axial and tangential maps | Added | Reference comparison and keratoconus/screenshots/README.md phone maps; assumed geometry. |
@@ -15,8 +15,8 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | KC07 | Keratoconus | Pass/Retake quality assessment | Added | keratoconus/Three-photo-comparison.md; two pass / one flagged replay. |
 | KC08 | Keratoconus | Processing time | Partial | Historical phone times included; same-build benchmark missing. |
 | KC09 | Keratoconus | Desktop versus Android maps | Added | keratoconus/smartkc-reference-comparison.csv; rendered-rank comparison only. |
-| KC10 | Keratoconus | Original exported report ZIPs | Pending | Original ZIPs local; numerical extracts published, media permission pending. |
-| DE01 | Dry eye | Original Placido videos | Pending | Video-preview screenshot and complete crop/preview report added; original MP4 not included and still pending. |
+| KC10 | Keratoconus | Original exported report ZIPs | Added | keratoconus/phone-exports/README.md: three complete 0.9.4 ZIPs, 11 members each, original bytes and CRC verified. |
+| DE01 | Dry eye | Original Placido videos | Added | dry-eye/original-video/dryeyesproof2.mp4: source SHA-256 matches the 0.9.18 report and 6.625-second result. |
 | DE02 | Dry eye | Ring segmentation results | Partial | 0.9.18 anchor ring count and aligned crops included; no separate segmentation label image in supplied ZIP. |
 | DE03 | Dry eye | Blink timestamps | Added | dry-eye/similarity-0917/report.json; candidate reopening at 1 s. |
 | DE04 | Dry eye | Motion/correlation measurements | Added | dry-eye/similarity-0917/trace.csv |
@@ -57,8 +57,8 @@ Paper work remains paused. Screenshot collection is complete for all three modul
 ### Collection order
 
 1. Pterygium result and heatmap pairs: **received and added (4/4)**.
-2. Keratoconus capture review, axial/tangential maps and repeatability: **received and added (4/4)**. A coloured ring-processing overlay is now added; original photo and raw label mask remain pending.
-3. Dry-eye preview/result, symptom summary and complete analysis ZIP: **received and added**. Original video and separate segmentation-label output remain pending.
+2. Keratoconus capture review, axial/tangential maps and repeatability: **received and added (4/4)**. A coloured ring-processing overlay, three full-resolution photos and complete exports containing raw masks are now added. Exact photo-to-report pairing remains unverified.
+3. Dry-eye preview/result, symptom summary and complete analysis ZIP: **received and added**. Original video is now added with a matching report-source hash; a separate dry-eye segmentation-label output remains pending.
 4. Phone specifications: **received and added** (OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14). Airplane-mode screenshots are now **received for all three modules**; keratoconus and dry eye include processing and result states. APP04 is Added for this scoped demonstration. KC02 is Added for the coloured ring overlay. Performance measurements remain outstanding.
 5. Real-life hardware photographs: **received and added (4/4)**; HW01 is Added. **Costs received: INR 5,654**, with combined printing and board/OTG prices preserved; HW04 is Added. **Component names confirmed from the supplied table: WS2812B ring and ATtiny85 Digispark board. Material specifications received: PA12 head/base and PLA diffuser; STL geometry, volumes and estimated masses recorded. Next: physical measurements**; measured electrical specifications remain missing. A rigid camera mount or calibrated working distance is not established by the photos.
 6. Recover missing training histories/prediction scores and run the remaining controlled comparisons where feasible.
@@ -68,3 +68,5 @@ Paper work remains paused. Screenshot collection is complete for all three modul
 The user-reported pterygium built-in sample failure remains untriaged. The submitted symptom text also has replacement characters in three answer separators. See [known issues](overall/KNOWN-ISSUES.md). Neither issue is fixed by this evidence upload.
 
 The user confirms that the printed parts are the same designs at 100% scale. Nominal geometry is documented; HW05 remains Partial specifically because it requests physical measurements.
+
+Latest originals: three full-resolution Placido photographs, three complete 0.9.4 phone-export ZIPs and the exact dry-eye MP4 are now added. KC01, KC10 and DE01 are Added. The dry-eye video hash matches; keratoconus photo-to-report hashes do not, so pairing remains unverified. The three supplied export capture IDs match the repeatability screenshot; these are not the older replay comparison captures.

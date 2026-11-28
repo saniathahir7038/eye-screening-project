@@ -13,3 +13,5 @@ The 25.728-second video has 206 requested samples at 125 ms spacing. The candida
 The earlier source-linked documentation describes exact-crop agreement: [tracking notes](../../docs/DRY-EYE-TRACKING.md). A controlled compensation-on/off replay is still missing. Version-to-version tracking improvements also change other logic and must not be advertised as an isolated motion ablation.
 
 [Desktop lossless replay](desktop-lossless-replay.csv) is a separate decoder replay of the successful source. Agreement of an interval is not pixel parity with Android decoding. [Results summary](results-summary.json) distinguishes interval types and reports sample-level reason counts. Sample rejection is not video rejection. Elapsed processing time was not recorded in these exports.
+
+[Original video](original-video/README.md) is now included and its SHA-256 exactly matches the 0.9.18 report source.

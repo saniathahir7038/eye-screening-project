@@ -1,0 +1,7 @@
+Calculated on this phone in 12.3 seconds.
+11 rings detected.
+
+Capture check: prototype fit check passed
+The surface fit passed the prototype consistency checks. This does not verify calibration, disease status or clinical accuracy.
+
+Grey areas have insufficient ring information. These experimental maps do not diagnose keratoconus.

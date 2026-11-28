@@ -1,0 +1,54 @@
+{
+  "received_date": "2026-11-28",
+  "photos": [
+    {
+      "file": "keratoconus/originals/proof1.jpg",
+      "sha256": "e32739dd98f46f0167fde53f07d4f39e7cdf2e8690ad25a65e60cf9284e15d52"
+    },
+    {
+      "file": "keratoconus/originals/proof2.jpg",
+      "sha256": "9eda6e3fc0afad6b3a3791211067d0fc66041d51b411fc5e6442b01f71294139"
+    },
+    {
+      "file": "keratoconus/originals/proof3.jpg",
+      "sha256": "860df4b809b3f2b0201fda0a0969bfd0525aa7b2f81e44a931158e9bc06e2e79"
+    }
+  ],
+  "reports": [
+    {
+      "archive": "keratoconus/phone-exports/report1/original-report.zip",
+      "capture_id": "301a18e0-78e4-496c-a299-3ba338185cb5",
+      "reported_source_sha256": "0fc97f940e9d07e9d3ecd379597ed208a97d870fcaeac5bf1f5780cfd9393544",
+      "app_version": "0.9.4-dry-eye-brightness-check",
+      "rings_detected": 12,
+      "supported_meridians": 346,
+      "surface_points": 6906,
+      "reported_elapsed_seconds": 9.895,
+      "geometry_confirmed": false
+    },
+    {
+      "archive": "keratoconus/phone-exports/report2/original-report.zip",
+      "capture_id": "76890cd2-b063-4178-8522-57d25e69f2dd",
+      "reported_source_sha256": "4852f35ff83d29c95dd6703f5688dea2c91b934932a627228d6424a2d4b10eea",
+      "app_version": "0.9.4-dry-eye-brightness-check",
+      "rings_detected": 11,
+      "supported_meridians": 341,
+      "surface_points": 6761,
+      "reported_elapsed_seconds": 12.275,
+      "geometry_confirmed": false
+    },
+    {
+      "archive": "keratoconus/phone-exports/report3/original-report.zip",
+      "capture_id": "68adf936-dd41-4809-8306-db001d3e6f8f",
+      "reported_source_sha256": "199df82f211532fb3067b2c569c1010f431641820041b0cd2e2787815a55fa30",
+      "app_version": "0.9.4-dry-eye-brightness-check",
+      "rings_detected": 11,
+      "supported_meridians": 296,
+      "surface_points": 5899,
+      "reported_elapsed_seconds": 9.965,
+      "geometry_confirmed": false
+    }
+  ],
+  "photo_to_report_pairing": "Not byte-verified: none of the supplied photo file hashes match any reported source hash. Filenames alone are not proof of pairing.",
+  "scope": "These 0.9.4 phone exports are distinct from the older Three-photo-comparison replay set. Capture IDs match the previously supplied repeatability screenshot. No disease labels are established."
+}

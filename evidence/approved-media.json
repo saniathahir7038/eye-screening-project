@@ -3,7 +3,7 @@
   "permission": {
     "public_repository_publication_confirmed_by_user": true,
     "confirmation_date": "2026-11-28",
-    "scope": "Listed module/functional-test screenshots, approved dry-eye text/archive, device-specifications screenshot and user-supplied hardware photographs.",
+    "scope": "Listed module/functional-test screenshots, approved dry-eye text/archive, device-specifications screenshot and user-supplied hardware photographs. Original dryeyesproof2.mp4, proof1/2/3.jpg and report1/report2_/report3.zip supplied for publication in this collection.",
     "positive_example_source": "User will provide; attribution pending",
     "keratoconus_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026.",
     "dry_eye_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
@@ -14,7 +14,8 @@
       "scope": "Pterygium, keratoconus and dry-eye offline-test screenshots provided for this collection",
       "basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
     },
-    "hardware_photo_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible."
+    "hardware_photo_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible.",
+    "originals_and_keratoconus_reports_authorization_basis": "On 28 November 2026, after being told these exact seven files would be publicly viewable and downloadable in Sania's repository, the user confirmed they are their own photos and explicitly instructed: now upload."
   },
   "interpretation": "Module demonstrations and existing research results, not new independent clinical cases. Pterygium clinical labels and source attribution remain unverified; keratoconus geometry remains assumed.",
   "app_version": "Not visible in supplied screenshots",
@@ -236,6 +237,50 @@
       "publication_permission_confirmed": true,
       "publication_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible.",
       "original_bytes_preserved": true
+    },
+    {
+      "file": "dry-eye/original-video/dryeyesproof2.mp4",
+      "source_name": "dryeyesproof2.mp4",
+      "sha256": "c69a4a29b0a4be28d481375585f8723c6302b2464a0be4df41a4be5003181970",
+      "bytes": 43862364,
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "On 28 November 2026, after being told these exact seven files would be publicly viewable and downloadable in Sania's repository, the user confirmed they are their own photos and explicitly instructed: now upload.",
+      "original_bytes_preserved": true,
+      "media_type": "original-video",
+      "module": "dry-eye"
+    },
+    {
+      "file": "keratoconus/originals/proof1.jpg",
+      "source_name": "proof1.jpg",
+      "sha256": "e32739dd98f46f0167fde53f07d4f39e7cdf2e8690ad25a65e60cf9284e15d52",
+      "bytes": 3022588,
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "On 28 November 2026, after being told these exact seven files would be publicly viewable and downloadable in Sania's repository, the user confirmed they are their own photos and explicitly instructed: now upload.",
+      "original_bytes_preserved": true,
+      "media_type": "original-photograph",
+      "module": "keratoconus"
+    },
+    {
+      "file": "keratoconus/originals/proof2.jpg",
+      "source_name": "proof2.jpg",
+      "sha256": "9eda6e3fc0afad6b3a3791211067d0fc66041d51b411fc5e6442b01f71294139",
+      "bytes": 3444875,
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "On 28 November 2026, after being told these exact seven files would be publicly viewable and downloadable in Sania's repository, the user confirmed they are their own photos and explicitly instructed: now upload.",
+      "original_bytes_preserved": true,
+      "media_type": "original-photograph",
+      "module": "keratoconus"
+    },
+    {
+      "file": "keratoconus/originals/proof3.jpg",
+      "source_name": "proof3.jpg",
+      "sha256": "860df4b809b3f2b0201fda0a0969bfd0525aa7b2f81e44a931158e9bc06e2e79",
+      "bytes": 3556698,
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "On 28 November 2026, after being told these exact seven files would be publicly viewable and downloadable in Sania's repository, the user confirmed they are their own photos and explicitly instructed: now upload.",
+      "original_bytes_preserved": true,
+      "media_type": "original-photograph",
+      "module": "keratoconus"
     }
   ],
   "collection_updated": "2026-11-28",
@@ -273,6 +318,48 @@
         ".txt": 1,
         ".csv": 1
       }
+    },
+    {
+      "file": "keratoconus/phone-exports/report1/original-report.zip",
+      "source_name": "report1.zip",
+      "sha256": "03605c88a7106bf6197b4ab3c5685dba03491e28c8bd31e03bd10517e6d6348e",
+      "bytes": 1865552,
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "On 28 November 2026, after being told these exact seven files would be publicly viewable and downloadable in Sania's repository, the user confirmed they are their own photos and explicitly instructed: now upload.",
+      "original_bytes_preserved": true,
+      "module": "keratoconus",
+      "contains_eye_media": true,
+      "contains_original_video": false,
+      "member_count": 11,
+      "uncompressed_bytes": 2356175
+    },
+    {
+      "file": "keratoconus/phone-exports/report2/original-report.zip",
+      "source_name": "report2_.zip",
+      "sha256": "a9d6a37c0a707c8003b748a3fdd034b244684e2c8071852156865895c608d46a",
+      "bytes": 1947231,
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "On 28 November 2026, after being told these exact seven files would be publicly viewable and downloadable in Sania's repository, the user confirmed they are their own photos and explicitly instructed: now upload.",
+      "original_bytes_preserved": true,
+      "module": "keratoconus",
+      "contains_eye_media": true,
+      "contains_original_video": false,
+      "member_count": 11,
+      "uncompressed_bytes": 2437365
+    },
+    {
+      "file": "keratoconus/phone-exports/report3/original-report.zip",
+      "source_name": "report3.zip",
+      "sha256": "b630180e72fe3c25cca493a2ac59f64d86e609444c9310335ee44fed36ae6b27",
+      "bytes": 1833365,
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "On 28 November 2026, after being told these exact seven files would be publicly viewable and downloadable in Sania's repository, the user confirmed they are their own photos and explicitly instructed: now upload.",
+      "original_bytes_preserved": true,
+      "module": "keratoconus",
+      "contains_eye_media": true,
+      "contains_original_video": false,
+      "member_count": 11,
+      "uncompressed_bytes": 2325855
     }
   ]
 }

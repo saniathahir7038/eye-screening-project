@@ -61,7 +61,7 @@ for record in approved['screenshots']:
     check(record['publication_permission_confirmed'] is True and hashlib.sha256(p.read_bytes()).hexdigest() == record['sha256'], 'Approved screenshot permission and hash: '+record['file'])
     approved_paths.add(p)
 restricted = [p for p in ROOT.rglob('*') if p.is_file() and p.suffix.lower() in {'.jpg', '.jpeg', '.mp4', '.bin', '.apk'}]
-check(all(p.resolve() in approved_paths for p in restricted), 'Only individually approved eye screenshots present; no other restricted media')
+check(all(p.resolve() in approved_paths for p in restricted), 'Only individually authorized photographs, video and screenshots present')
 check(len(approved_paths) == len(approved['screenshots']) and len(approved_paths) > 0, 'Approved screenshot records are unique and match the files')
 archive_paths = set()
 for record in approved.get('archives', []):
@@ -73,9 +73,12 @@ for record in approved.get('archives', []):
         check(all(not PurePosixPath(n.replace('\\', '/')).is_absolute() and '..' not in PurePosixPath(n.replace('\\', '/')).parts for n in names), 'Archive member paths remain relative: '+record['file'])
         check(len(names) == len(set(names)) == record['member_count'], 'Archive member count and uniqueness: '+record['file'])
         check(z.testzip() is None, 'Original media archive CRC check: '+record['file'])
-        check(not any(n.lower().endswith(('.mp4', '.mov', '.avi')) for n in names), 'Approved dry-eye archive has no original video')
+        check(not any(n.lower().endswith(('.mp4', '.mov', '.avi')) for n in names), 'Report archive has no undeclared original video')
         check(json.loads(z.read('report.json')) == json.loads((p.parent/'report.json').read_text(encoding='utf-8')), 'Archive report matches extracted report')
-        check(z.read('trace.csv') == (p.parent/'trace.csv').read_bytes(), 'Archive trace matches exact extracted bytes')
+        if record['module'] == 'dry-eye':
+            check(z.read('trace.csv') == (p.parent/'trace.csv').read_bytes(), 'Archive trace matches exact extracted bytes')
+        elif record['module'] == 'keratoconus':
+            check({'ring-mask.bin', 'axial.png', 'tangential.png', 'rings.png'} <= set(names), 'Keratoconus export includes masks and maps')
     archive_paths.add(p)
 for p in ROOT.rglob('*.zip'):
     with zipfile.ZipFile(p) as z:
@@ -90,6 +93,12 @@ latest_trace = list(csv.DictReader((latest/'trace.csv').open(encoding='utf-8')))
 check(len(latest_trace) == latest_report['exported_samples'] == 206, 'New 0.9.18 report contains 206 trace samples')
 check(latest_report['interval_seconds'] == 6.625 and latest_report['candidate_blink_seconds'] == 1, 'New report matches displayed dry-eye interval and blink candidate')
 check((latest/'trace.csv').read_bytes() == (ROOT/'dry-eye/similarity-0917/trace.csv').read_bytes(), '0.9.18 trace is the same saved-video trace as 0.9.17; not an independent case')
+video = ROOT/'dry-eye/original-video/dryeyesproof2.mp4'
+check(hashlib.sha256(video.read_bytes()).hexdigest() == latest_report['source_sha256'], 'Original dry-eye MP4 matches the 0.9.18 report source SHA-256')
+exports = json.loads((ROOT/'keratoconus/phone-exports/index.json').read_text(encoding='utf-8'))
+check(len(exports['photos']) == len(exports['reports']) == 3, 'Three supplied photographs and three complete keratoconus exports indexed')
+for record in exports['photos']:
+    check(hashlib.sha256((ROOT/record['file']).read_bytes()).hexdigest() == record['sha256'], 'Indexed original photo hash: '+record['file'])
 result = {'date': '2026-11-28', 'scope': 'Evidence integrity only; not clinical validation or a new model evaluation', 'checklist_items': len(rows), 'status_counts': dict(collections.Counter(r['status'] for r in rows)), 'checks_passed': len(checks), 'checks': checks}
 (ROOT/'validation.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
 print(json.dumps({k:v for k,v in result.items() if k != 'checks'}, indent=2))

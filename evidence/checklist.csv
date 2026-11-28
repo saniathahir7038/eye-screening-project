@@ -1,5 +1,5 @@
 id,module,requirement,status,evidence_or_next_action
-KC01,Keratoconus,Original Placido photographs,Partial,keratoconus/screenshots/README.md shows the capture-review image; full-resolution original photograph still pending.
+KC01,Keratoconus,Original Placido photographs,Added,keratoconus/originals/README.md: three supplied full-resolution photos. Exact pairing to supplied reports is not byte-verified.
 KC02,Keratoconus,Segmented ring images,Added,overall/offline-tests/keratoconus-processing-airplane.jpg: coloured ring overlay during processing. Raw label mask is not supplied.
 KC03,Keratoconus,Detected ring counts,Added,keratoconus/Three-photo-comparison.json
 KC04,Keratoconus,Axial and tangential maps,Added,Reference comparison and keratoconus/screenshots/README.md phone maps; assumed geometry.
@@ -8,8 +8,8 @@ KC06,Keratoconus,Surface-point counts,Added,keratoconus/Three-photo-comparison.j
 KC07,Keratoconus,Pass/Retake quality assessment,Added,keratoconus/Three-photo-comparison.md; two pass / one flagged replay.
 KC08,Keratoconus,Processing time,Partial,Historical phone times included; same-build benchmark missing.
 KC09,Keratoconus,Desktop versus Android maps,Added,keratoconus/smartkc-reference-comparison.csv; rendered-rank comparison only.
-KC10,Keratoconus,Original exported report ZIPs,Pending,"Original ZIPs local; numerical extracts published, media permission pending."
-DE01,Dry eye,Original Placido videos,Pending,Video-preview screenshot and complete crop/preview report added; original MP4 not included and still pending.
+KC10,Keratoconus,Original exported report ZIPs,Added,"keratoconus/phone-exports/README.md: three complete 0.9.4 ZIPs, 11 members each, original bytes and CRC verified."
+DE01,Dry eye,Original Placido videos,Added,dry-eye/original-video/dryeyesproof2.mp4: source SHA-256 matches the 0.9.18 report and 6.625-second result.
 DE02,Dry eye,Ring segmentation results,Partial,0.9.18 anchor ring count and aligned crops included; no separate segmentation label image in supplied ZIP.
 DE03,Dry eye,Blink timestamps,Added,dry-eye/similarity-0917/report.json; candidate reopening at 1 s.
 DE04,Dry eye,Motion/correlation measurements,Added,dry-eye/similarity-0917/trace.csv

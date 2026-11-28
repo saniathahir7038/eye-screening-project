@@ -1,0 +1,58 @@
+{
+  "schema": "eye-map-lab\/1",
+  "app_version": "0.9.4-dry-eye-brightness-check",
+  "status": "complete",
+  "capture_id": "301a18e0-78e4-496c-a299-3ba338185cb5",
+  "source_sha256": "0fc97f940e9d07e9d3ecd379597ed208a97d870fcaeac5bf1f5780cfd9393544",
+  "phone_model": "LE2101",
+  "geometry_confirmed": false,
+  "diagnosis_available": false,
+  "rings_detected": 12,
+  "detected_center_normalized_x": 0.5055205281575521,
+  "detected_center_normalized_y": 0.49524325561523436,
+  "attempts": [
+    {
+      "left_half_resolution": 508,
+      "top_half_resolution": 740,
+      "model_input": "grayscale",
+      "status": "accepted",
+      "map_quality": {
+        "method": "engineering-fit-check\/1",
+        "consistent": true,
+        "relative_fit_rms": 5.146285802488331E-4,
+        "reason": "The surface fit passed the prototype consistency checks. This does not verify calibration, disease status or clinical accuracy.",
+        "max_relative_fit_rms": 0.01,
+        "max_condition": 1000000000,
+        "clinically_validated": false
+      },
+      "surface_points": 6906,
+      "supported_meridians": 346,
+      "fit_rms_mm": 0.0023898919683642433,
+      "surface_radius_assumed_mm": 4.643916136971412,
+      "fit_condition": 1620.1804639208644
+    }
+  ],
+  "selected_attempt": 1,
+  "map_quality": {
+    "method": "engineering-fit-check\/1",
+    "consistent": true,
+    "relative_fit_rms": 5.146285802488331E-4,
+    "reason": "The surface fit passed the prototype consistency checks. This does not verify calibration, disease status or clinical accuracy.",
+    "max_relative_fit_rms": 0.01,
+    "max_condition": 1000000000,
+    "clinically_validated": false
+  },
+  "computed_on_phone": true,
+  "mode": "assumed-geometry-native-port",
+  "elapsed_seconds": 9.895,
+  "surface_points": 6906,
+  "supported_meridians": 346,
+  "fit_rms_mm": 0.0023898919683642433,
+  "fit_condition": 1620.1804639208644,
+  "surface_radius_assumed_mm": 4.643916136971412,
+  "assumed_gap_correction_mm": -7.06266290571212,
+  "source_center_normalized_x": 0.5053333333333333,
+  "source_center_normalized_y": 0.495,
+  "preset": "OnePlus 9R; portrait sensor 4.8x6.4mm; focal 4.745mm; 2x; nominal 75mm; camera gap 4mm; study distance curve",
+  "limitations": "Experimental native port; desktop pixel parity is not established. Grey areas have insufficient support. No disease classification, calibrated K readings or probability is produced."
+}
