@@ -1,6 +1,6 @@
 # Evidence progress — 28 November 2026
 
-**Added: 23**, **Partial: 8**, **Pending: 3**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 24**, **Partial: 8**, **Pending: 2**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
 Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
 
@@ -44,9 +44,9 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | APP04 | Application | Offline functionality tests | Added | overall/offline-tests/README.md: all three Airplane-mode screenshot demonstrations, with processing/result states for KC/dry eye; not instrumented network verification. |
 | APP05 | Application | Quality rejection rates by module | Partial | Convenience-mask and historical gate counts exist; common-cohort study missing. |
 | APP06 | Application | Smartphone specifications | Added | overall/device-specifications.jpg and device-and-build.json: OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14. |
-| HW01 | Hardware | Assembled-device photographs | Pending | Need actual assembled photos and publication permission. |
+| HW01 | Hardware | Assembled-device photographs | Added | hardware/photos/README.md: four real-life photographs showing illuminated rings, phone/attachment connection, LED/controller and printed parts. |
 | HW02 | Hardware | 3D attachment design | Added | ../smartkc/hardware/; CAD extents/hash record added. |
-| HW03 | Hardware | Component specifications | Partial | Upstream design specified; actual fitted components not independently verified. |
+| HW03 | Hardware | Component specifications | Partial | Hardware photos show a 12-package LED ring and USB controller; exact fitted models, printing material and electrical specifications still unconfirmed. |
 | HW04 | Hardware | Individual and total costs | Missing | Actual component and printing costs needed; upstream estimates are not receipts. |
 | HW05 | Hardware | Measured attachment dimensions | Partial | CAD extents available; physical measurements remain missing. |
 
@@ -60,7 +60,7 @@ Paper work remains paused. Screenshot collection is complete for all three modul
 2. Keratoconus capture review, axial/tangential maps and repeatability: **received and added (4/4)**. A coloured ring-processing overlay is now added; original photo and raw label mask remain pending.
 3. Dry-eye preview/result, symptom summary and complete analysis ZIP: **received and added**. Original video and separate segmentation-label output remain pending.
 4. Phone specifications: **received and added** (OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14). Airplane-mode screenshots are now **received for all three modules**; keratoconus and dry eye include processing and result states. APP04 is Added for this scoped demonstration. KC02 is Added for the coloured ring overlay. Performance measurements remain outstanding.
-5. **Next: assembled hardware photographs**, then physical dimensions and actual costs. The photos should show the real current setup, including a handheld arrangement if no fixed mount is used.
+5. Real-life hardware photographs: **received and added (4/4)**; HW01 is Added. **Next: actual component names and costs**, then physical measurements. A rigid camera mount or calibrated working distance is not established by the photos.
 6. Recover missing training histories/prediction scores and run the remaining controlled comparisons where feasible.
 
 ### Open software issues

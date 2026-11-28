@@ -3,7 +3,7 @@
   "permission": {
     "public_repository_publication_confirmed_by_user": true,
     "confirmation_date": "2026-11-28",
-    "scope": "Listed module screenshots, approved dry-eye supplementary files/archive, device-specifications screenshot and the approved three-module offline-test screenshot set.",
+    "scope": "Listed module/functional-test screenshots, approved dry-eye text/archive, device-specifications screenshot and user-supplied hardware photographs.",
     "positive_example_source": "User will provide; attribution pending",
     "keratoconus_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026.",
     "dry_eye_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
@@ -13,7 +13,8 @@
       "date": "2026-11-28",
       "scope": "Pterygium, keratoconus and dry-eye offline-test screenshots provided for this collection",
       "basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
-    }
+    },
+    "hardware_photo_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible."
   },
   "interpretation": "Module demonstrations and existing research results, not new independent clinical cases. Pterygium clinical labels and source attribution remain unverified; keratoconus geometry remains assumed.",
   "app_version": "Not visible in supplied screenshots",
@@ -186,6 +187,54 @@
       "view": "Ring-signal result",
       "publication_permission_confirmed": true,
       "publication_authorization_basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026.",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "hardware/photos/illuminated-ring-interior.jpeg",
+      "source_name": "WhatsApp Image 2026-11-28 at 6.19.13 PM (1).jpeg",
+      "sha256": "e49a73e882062574edd5bf6fa2411359524ddfef43afbcc96b8bcc60d8734747",
+      "bytes": 150883,
+      "module": "hardware",
+      "media_type": "prototype photograph",
+      "view": "Illuminated ring-pattern interior",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible.",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "hardware/photos/phone-and-attachment.jpeg",
+      "source_name": "WhatsApp Image 2026-11-28 at 6.19.13 PM.jpeg",
+      "sha256": "bbb56644bc0c5d8a83928be68e450ef86ec84146cb2af7e181495b1301e47cc0",
+      "bytes": 155286,
+      "module": "hardware",
+      "media_type": "prototype photograph",
+      "view": "Attachment beside phone with USB/controller wiring",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible.",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "hardware/photos/led-ring-and-controller.jpeg",
+      "source_name": "WhatsApp Image 2026-11-28 at 6.19.14 PM.jpeg",
+      "sha256": "289b65059da64744b8d8156fcf243b6342159f60b61448c806716d449d3e09e4",
+      "bytes": 146246,
+      "module": "hardware",
+      "media_type": "prototype photograph",
+      "view": "LED ring, three-wire link and USB controller",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible.",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "hardware/photos/printed-components.jpeg",
+      "source_name": "WhatsApp Image 2026-11-28 at 6.19.16 PM.jpeg",
+      "sha256": "32699ec5e0dff3bed903e0c5a6f41c60384ad870c86069f686e18b6a069605c8",
+      "bytes": 98942,
+      "module": "hardware",
+      "media_type": "prototype photograph",
+      "view": "Separated printed components and LED support",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User supplied these four real-life prototype photographs in response to the requested hardware-evidence step of the ongoing public-repository collection. No eye images, faces, addresses or device serial identifiers are visible.",
       "original_bytes_preserved": true
     }
   ],
