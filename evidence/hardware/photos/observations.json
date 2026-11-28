@@ -24,5 +24,13 @@
     "physical_dimensions_measured_mm": null,
     "camera_to_cornea_distance_measured_mm": null
   },
-  "interpretation": "Upstream SmartKC specifies WS2812/WS2812B and ATtiny85/Digispark, but readable fitted-part identifiers or user confirmation are still needed. Photo appearance does not verify exact original-STL geometry, calibration, optical power or clinical performance."
+  "interpretation": "Photographs show assembly features. Separately, the supplied component table identifies WS2812B and ATtiny85 Digispark. This does not establish printing material, measured electrical conditions, physical dimensions, calibrated geometry or clinical performance.",
+  "separately_reported_by_user": {
+    "source": "Component-table screenshot and cost message, 28 November 2026",
+    "led_model": "WS2812B 12-bit RGB circular LED ring",
+    "controller_model": "ATtiny85 Digispark USB development board",
+    "printing_cost_inr": 4844,
+    "total_supplied_cost_inr": 5654,
+    "cost_details": "../reported-costs.json"
+  }
 }

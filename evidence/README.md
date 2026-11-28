@@ -18,5 +18,5 @@ Keratoconus results show ring processing and experimental reconstruction under a
 1. Confirm permission for public eye media, then select originals, masks, result screenshots and complete exports.
 2. Recover training histories and per-image predictions if still available; do not retrain merely to fabricate historical curves.
 3. Record one offline demonstration, inference/processing times and peak RAM for each module on one APK/device.
-4. Supply assembled-hardware photos, actual costs and physical dimensions.
+4. Hardware photos and reported costs (INR 5,654) are added; verify fitted component variants and collect physical dimensions.
 5. Run the missing controlled motion-compensation and clear/blur/dark quality comparisons, recording exact input lists and settings.

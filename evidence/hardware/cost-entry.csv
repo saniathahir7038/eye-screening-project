@@ -1,9 +1,7 @@
 item,quantity,unit_cost_inr,total_cost_inr,evidence,status
-Printed Placido head,,,,,Not supplied
-Printed Placido base,,,,,Not supplied
-Printed diffuser,,,,,Not supplied
-LED ring,,,,,Not supplied
-Controller board,,,,,Not supplied
-OTG cable,,,,,Not supplied
-Mount or phone case,,,,,Not supplied
-Wiring and other materials,,,,,Not supplied
+3D printing (combined printed parts),,,4844,"User-reported spending, 28 November 2026",Reported; receipt not supplied
+ATtiny85 USB board and OTG cable (combined),,,483,"User-reported spending, 28 November 2026",Reported; receipt not supplied
+Ring LED,,,250,"User-reported spending, 28 November 2026",Reported; receipt not supplied
+Insulated wires,,,65,"User-reported spending, 28 November 2026",Reported; receipt not supplied
+Break wires (user wording),,,12,"User-reported spending, 28 November 2026",Reported; receipt not supplied
+TOTAL,,,5654,Sum of reported costs,Reported

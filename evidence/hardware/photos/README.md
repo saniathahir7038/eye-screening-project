@@ -18,7 +18,7 @@ The attachment sits beside the phone with wiring to a USB controller board and a
 
 ![LED ring and three-wire connection to USB controller](led-ring-and-controller.jpeg)
 
-A ring with 12 visible LED packages is connected by three wires to a small USB controller board. The photograph does not provide readable component identifiers, measured voltage or current. The upstream design calls for a WS2812/WS2812B ring and ATtiny85/Digispark; the fitted devices' exact models remain to be confirmed rather than inferred from their appearance.
+A ring with 12 visible LED packages is connected by three wires to a small USB controller board. The photograph does not provide readable component identifiers, measured voltage or current. The upstream design calls for a WS2812/WS2812B ring and ATtiny85/Digispark; a subsequently supplied component-table screenshot identifies WS2812B and ATtiny85 Digispark. Those names come from the supplied table, not from readable markings in this photograph.
 
 ## Separate printed parts and LED support
 

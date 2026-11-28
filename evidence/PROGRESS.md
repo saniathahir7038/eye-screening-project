@@ -1,6 +1,6 @@
-# Evidence progress — 28 November 2026
+# Evidence progress â€” 28 November 2026
 
-**Added: 24**, **Partial: 8**, **Pending: 2**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 25**, **Partial: 8**, **Pending: 2**, **Missing: 8**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
 Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
 
@@ -46,8 +46,8 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | APP06 | Application | Smartphone specifications | Added | overall/device-specifications.jpg and device-and-build.json: OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14. |
 | HW01 | Hardware | Assembled-device photographs | Added | hardware/photos/README.md: four real-life photographs showing illuminated rings, phone/attachment connection, LED/controller and printed parts. |
 | HW02 | Hardware | 3D attachment design | Added | ../smartkc/hardware/; CAD extents/hash record added. |
-| HW03 | Hardware | Component specifications | Partial | Hardware photos show a 12-package LED ring and USB controller; exact fitted models, printing material and electrical specifications still unconfirmed. |
-| HW04 | Hardware | Individual and total costs | Missing | Actual component and printing costs needed; upstream estimates are not receipts. |
+| HW03 | Hardware | Component specifications | Partial | Supplied component table identifies WS2812B 12-LED RGB ring and ATtiny85 Digispark USB board. Printing material and measured electrical specifications remain unconfirmed. |
+| HW04 | Hardware | Individual and total costs | Added | hardware/cost-entry.csv and reported-costs.json: user-reported total INR 5654; printing and board/OTG grouped, receipts not supplied. |
 | HW05 | Hardware | Measured attachment dimensions | Partial | CAD extents available; physical measurements remain missing. |
 
 ## Current collection session
@@ -60,7 +60,7 @@ Paper work remains paused. Screenshot collection is complete for all three modul
 2. Keratoconus capture review, axial/tangential maps and repeatability: **received and added (4/4)**. A coloured ring-processing overlay is now added; original photo and raw label mask remain pending.
 3. Dry-eye preview/result, symptom summary and complete analysis ZIP: **received and added**. Original video and separate segmentation-label output remain pending.
 4. Phone specifications: **received and added** (OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14). Airplane-mode screenshots are now **received for all three modules**; keratoconus and dry eye include processing and result states. APP04 is Added for this scoped demonstration. KC02 is Added for the coloured ring overlay. Performance measurements remain outstanding.
-5. Real-life hardware photographs: **received and added (4/4)**; HW01 is Added. **Next: actual component names and costs**, then physical measurements. A rigid camera mount or calibrated working distance is not established by the photos.
+5. Real-life hardware photographs: **received and added (4/4)**; HW01 is Added. **Costs received: INR 5,654**, with combined printing and board/OTG prices preserved; HW04 is Added. **Component names confirmed from the supplied table: WS2812B ring and ATtiny85 Digispark board. Next: physical measurements and printing material**; measured electrical specifications remain missing. A rigid camera mount or calibrated working distance is not established by the photos.
 6. Recover missing training histories/prediction scores and run the remaining controlled comparisons where feasible.
 
 ### Open software issues

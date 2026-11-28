@@ -1,0 +1,42 @@
+{
+  "reported_date": "2026-11-28",
+  "currency": "INR",
+  "source": "User message in project evidence collection",
+  "items": [
+    {
+      "item": "3D printing (combined printed parts)",
+      "total_cost_inr": 4844
+    },
+    {
+      "item": "ATtiny85 USB board and OTG cable (combined)",
+      "total_cost_inr": 483
+    },
+    {
+      "item": "Ring LED",
+      "total_cost_inr": 250
+    },
+    {
+      "item": "Insulated wires",
+      "total_cost_inr": 65
+    },
+    {
+      "item": "Break wires (user wording)",
+      "total_cost_inr": 12
+    }
+  ],
+  "total_cost_inr": 5654,
+  "scope": "Supplied printing, LED, controller/OTG and wire costs only; phone cost not supplied or included.",
+  "notes": [
+    "Board and OTG cost is a combined amount; no individual price split supplied.",
+    "Printed-part costs are combined; no per-part price split supplied.",
+    "Receipts and tax/shipping breakdown not supplied.",
+    "User-supplied component-table screenshot confirms WS2812B 12-bit RGB circular LED ring and ATtiny85 Digispark USB development board."
+  ],
+  "component_identification": {
+    "source": "User-supplied screenshot of component table, 28 November 2026",
+    "led": "WS2812B 12-bit RGB circular LED ring (12 LED packages)",
+    "controller": "ATtiny85 Digispark USB development board",
+    "source_file_name": "codex-clipboard-21b7aa5c-a43a-4a93-b2be-f3bd0ee94671.png",
+    "scope": "Model names documented from supplied table; electrical operating conditions not independently measured."
+  }
+}

@@ -4,11 +4,11 @@
   "checklist_items": 43,
   "status_counts": {
     "Partial": 8,
-    "Added": 24,
+    "Added": 25,
     "Pending": 2,
-    "Missing": 9
+    "Missing": 8
   },
-  "checks_passed": 218,
+  "checks_passed": 220,
   "checks": [
     "43 unique checklist requirements",
     "Explicit status on every requirement",
@@ -96,6 +96,8 @@
     "Markdown link resolves: hardware/README.md -> ../../smartkc/hardware/README.md",
     "Markdown link resolves: hardware/README.md -> cad-dimensions.json",
     "Markdown link resolves: hardware/README.md -> photos/README.md",
+    "Markdown link resolves: hardware/README.md -> cost-entry.csv",
+    "Markdown link resolves: hardware/README.md -> reported-costs.json",
     "Markdown link resolves: keratoconus/README.md -> Three-photo-comparison.md",
     "Markdown link resolves: keratoconus/README.md -> Three-photo-comparison.json",
     "Markdown link resolves: keratoconus/README.md -> smartkc-reference-comparison.png",
