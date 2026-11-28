@@ -31,6 +31,7 @@
     "controller_model": "ATtiny85 Digispark USB development board",
     "printing_cost_inr": 4844,
     "total_supplied_cost_inr": 5654,
-    "cost_details": "../reported-costs.json"
+    "cost_details": "../reported-costs.json",
+    "same_designs_printed_at_percent_scale": 100
   }
 }

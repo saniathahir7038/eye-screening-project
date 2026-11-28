@@ -48,7 +48,7 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | HW02 | Hardware | 3D attachment design | Added | ../smartkc/hardware/; CAD extents/hash record added. |
 | HW03 | Hardware | Component specifications | Partial | Supplied tables identify WS2812B ring, ATtiny85 Digispark board, PA12 head/base and PLA diffuser. Measured electrical conditions and independent printing-material verification remain missing. |
 | HW04 | Hardware | Individual and total costs | Added | hardware/cost-entry.csv and reported-costs.json: user-reported total INR 5654; printing and board/OTG grouped, receipts not supplied. |
-| HW05 | Hardware | Measured attachment dimensions | Partial | Supplied STL table matches repository rounded CAD extents; volumes and estimated masses recorded in hardware/reported-part-specifications.json. Physical measurements remain missing. |
+| HW05 | Hardware | Measured attachment dimensions | Partial | User confirms same STL designs printed at 100% scale; nominal CAD dimensions documented. Physical dimensions and print tolerances have not been measured. |
 
 ## Current collection session
 
@@ -66,3 +66,5 @@ Paper work remains paused. Screenshot collection is complete for all three modul
 ### Open software issues
 
 The user-reported pterygium built-in sample failure remains untriaged. The submitted symptom text also has replacement characters in three answer separators. See [known issues](overall/KNOWN-ISSUES.md). Neither issue is fixed by this evidence upload.
+
+The user confirms that the printed parts are the same designs at 100% scale. Nominal geometry is documented; HW05 remains Partial specifically because it requests physical measurements.

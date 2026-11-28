@@ -45,7 +45,13 @@
   "notes": [
     "Rounded bounding boxes agree with existing repository STL extents within 0.5 mm on every axis.",
     "Solid volumes are transcribed from supplied table; not independently recomputed in this update.",
-    "Masses are source estimates, not scale measurements; actual infill, print settings and hardware mass are not established.",
+    "Masses are source estimates, not scale measurements; infill and hardware mass are not established. User confirms 100% geometric print scale; this does not specify infill percentage.",
     "PA12 head/base and PLA diffuser are material specifications from the supplied table; no print receipt or independent material verification supplied."
-  ]
+  ],
+  "fabrication_confirmation": {
+    "source": "User confirmation in chat, 28 November 2026",
+    "same_designs_as_supplied": true,
+    "print_scale_percent": 100,
+    "interpretation": "Nominal printed-part dimensions follow the supplied STL geometry at 1:1 scale. Physical dimensions and printing tolerances have not been measured."
+  }
 }
