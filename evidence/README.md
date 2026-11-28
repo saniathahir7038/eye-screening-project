@@ -20,3 +20,5 @@ Keratoconus results show ring processing and experimental reconstruction under a
 3. Record one offline demonstration, inference/processing times and peak RAM for each module on one APK/device.
 4. Hardware photos and reported costs (INR 5,654) are added; verify fitted component variants and collect physical dimensions.
 5. Run the missing controlled motion-compensation and clear/blur/dark quality comparisons, recording exact input lists and settings.
+
+[Additional controlled PC experiments and training-artifact audit](experiments/README.md) are now included; phone performance remains pending an attached device. Physical measurement and source-credit follow-up were excluded by the user from current work.

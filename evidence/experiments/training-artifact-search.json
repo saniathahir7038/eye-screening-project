@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-28",
+  "search_root": "User Documents/Codex workspace",
+  "files_considered": 76703,
+  "excluded_directory_names": [
+    ".git",
+    ".gradle",
+    ".venv",
+    "LibreOffice_25.8.4.2_Win_x86-64",
+    "SourceDir",
+    "build",
+    "downloads",
+    "environments",
+    "gradle-dist",
+    "gradle-home",
+    "node_modules",
+    "site-packages",
+    "venv"
+  ],
+  "matching_files": [],
+  "other_locations_checked": [
+    "Project results and pterygium/artifacts",
+    "User Temp directory",
+    "SmartKC Sania Desktop folder"
+  ],
+  "conclusion": "No original training history or per-image prediction score artifact found in searched locations.",
+  "model_training_performed": false
+}

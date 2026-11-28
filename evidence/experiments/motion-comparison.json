@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-28",
+  "source_video_sha256": "c69a4a29b0a4be28d481375585f8723c6302b2464a0be4df41a4be5003181970",
+  "samples": 206,
+  "fps": 30.0,
+  "method": "Same OpenCV-decoded frames; apply recorded phone translation/scale/rotation versus fixed crop, then run unchanged production Java signal, brightness and residual-motion checks.",
+  "frozen_parameters": "Phone-recorded registration transforms and template-pass flags held fixed. Segmentation and tracker search are not refitted or rerun.",
+  "control": "Exact exported double-precision phone crops replayed independently and required to reproduce 6.625 seconds.",
+  "results": {
+    "registered": {
+      "kind": "CHANGE",
+      "interval_seconds": 6.625,
+      "blink_seconds": 1.0,
+      "baseline_index": "9",
+      "detail": "Sustained reflected-ring edge-signal reduction. Focus, motion, illumination and tear-film changes can all contribute."
+    },
+    "fixed": {
+      "kind": "INCONCLUSIVE",
+      "interval_seconds": null,
+      "blink_seconds": null,
+      "baseline_index": "-1",
+      "detail": "The ring pattern no longer matched the post-blink reference during the baseline at 1.63 seconds. No timing result."
+    },
+    "phone_exact": {
+      "kind": "CHANGE",
+      "interval_seconds": 6.625,
+      "blink_seconds": 1.0,
+      "baseline_index": "9",
+      "detail": "Sustained reflected-ring edge-signal reduction. Focus, motion, illumination and tear-film changes can all contribute."
+    }
+  },
+  "scope": "Offline controlled registration-application experiment on one existing recording, not a fresh Android capture or clinical validation.",
+  "limitations": [
+    "OpenCV frame selection and resizing differ from Android MediaMetadataRetriever; decoder times are exported.",
+    "Recorded template flags remain in both arms; turning off correction does not disable the downstream residual-motion or brightness safeguards.",
+    "A different outcome demonstrates algorithm sensitivity, not proof of tear-film breakup or better diagnostic accuracy."
+  ],
+  "production_sources_sha256": {
+    "pterygium/screening.py": "a5a7242839743fd284443158317bedc21c46d31fba961cc76b8e48ac332eb19d",
+    "pterygium/android_app/app/src/main/java/com/eyescreening/pterygium/RingVideoTracker.java": "e6b29eedbae066500cc62849c95f10e2774336f7ff60dbf60b8e651ba314c1a0",
+    "pterygium/android_app/app/src/main/java/com/eyescreening/pterygium/VideoMotionCheck.java": "c971e8dc5dabda2355acc37339dae3ee7c0b3dbce927c40c6c6b8d90e686dcb5",
+    "pterygium/android_app/app/src/main/java/com/eyescreening/pterygium/TearSignalTimeline.java": "4fdd0dea2f9efb3d2a229bed17da1e9f0826bf088483a85364ae2549d61dc880",
+    "pterygium/android_app/app/src/main/java/com/eyescreening/pterygium/TrackedTearSignal.java": "578d449a7ce07e39272a5d4225507891cbaa5e877bf08fce83c95d3e9c7329df"
+  }
+}

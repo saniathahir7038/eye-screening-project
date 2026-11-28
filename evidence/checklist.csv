@@ -17,7 +17,7 @@ DE05,Dry eye,Brightness measurements,Added,dry-eye/similarity-0917/trace.csv
 DE06,Dry eye,Ring-signal intervals,Added,dry-eye/results-summary.json; 6.625 s signal interval.
 DE07,Dry eye,Partial/Inconclusive/Usable quality,Partial,Partial numeric report plus successful 0.9.18 result screenshot added; full status demonstration still incomplete.
 DE08,Dry eye,With/without brightness safeguard,Added,dry-eye/README.md; historical same-source paired reports.
-DE09,Dry eye,With/without motion compensation,Missing,Controlled same-input on/off comparison has not been recovered.
+DE09,Dry eye,With/without motion compensation,Added,experiments/README.md: controlled same-video correction-applied versus fixed-crop replay with unchanged production Java safeguards and exact-phone-crop control; decoder limitations documented.
 DE10,Dry eye,Processing time,Missing,"Existing exports record video duration, not elapsed processing time."
 DE11,Dry eye,Original analysis report ZIPs,Added,"dry-eye/phone-review-0918/analysis-report.zip; complete 55 MB user-approved export, 622 members, CRC and hashes checked."
 PT01,Pterygium,Dataset distribution,Added,pterygium/dataset-splits.csv
@@ -28,7 +28,7 @@ PT05,Pterygium,Confusion matrix,Added,pterygium/confusion-matrices.png
 PT06,Pterygium,ROC-AUC curve,Missing,Per-image scores not recovered; final counts are insufficient.
 PT07,Pterygium,Grad-CAM heatmaps,Added,"pterygium/screenshots/README.md; four approved screenshots, two demonstrations; example-image attribution pending."
 PT08,Pterygium,Previous/domain-adapted comparison,Added,pterygium/model-comparison.png; baseline is previous APK model.
-PT09,Pterygium,Clear/blur/dark quality results,Partial,Historical quality-gate counts documented; controlled triplet missing.
+PT09,Pterygium,Clear/blur/dark quality results,Added,"experiments/quality-comparison.csv: controlled desktop reference/blur/dark triplets for four bundled images; 4/4 reference accepted, 0/4 in each degraded arm. Not an Android UI or clinical-cohort evaluation."
 PT10,Pterygium,Model size,Added,pterygium/model-assets.json; measured current file bytes.
 PT11,Pterygium,Inference time,Missing,Same-phone same-build measurement needed.
 APP01,Application,Screenshots of all three modules,Added,"Pterygium, keratoconus and dry-eye screenshot sets added (3/3 modules); dry-eye symptom summary included."
@@ -41,4 +41,4 @@ HW01,Hardware,Assembled-device photographs,Added,"hardware/photos/README.md: fou
 HW02,Hardware,3D attachment design,Added,../smartkc/hardware/; CAD extents/hash record added.
 HW03,Hardware,Component specifications,Partial,"Supplied tables identify WS2812B ring, ATtiny85 Digispark board, PA12 head/base and PLA diffuser. Measured electrical conditions and independent printing-material verification remain missing."
 HW04,Hardware,Individual and total costs,Added,"hardware/cost-entry.csv and reported-costs.json: user-reported total INR 5654; printing and board/OTG grouped, receipts not supplied."
-HW05,Hardware,Measured attachment dimensions,Partial,User confirms same STL designs printed at 100% scale; nominal CAD dimensions documented. Physical dimensions and print tolerances have not been measured.
+HW05,Hardware,Measured attachment dimensions,Deferred,User excluded physical attachment measurement collection from current scope; same-design 100% scale confirmation and nominal STL dimensions remain recorded.

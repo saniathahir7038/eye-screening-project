@@ -1,8 +1,8 @@
 # Evidence progress â€” 28 November 2026
 
-**Added: 28**, **Partial: 7**, **Pending: 0**, **Missing: 8**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 30**, **Partial: 5**, **Pending: 0**, **Missing: 7**, **Deferred: 1**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
-Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
+Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured. Deferred = explicitly excluded by the user from current work.
 
 | ID | Module | Evidence requested | Status | Evidence / next action |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | DE06 | Dry eye | Ring-signal intervals | Added | dry-eye/results-summary.json; 6.625 s signal interval. |
 | DE07 | Dry eye | Partial/Inconclusive/Usable quality | Partial | Partial numeric report plus successful 0.9.18 result screenshot added; full status demonstration still incomplete. |
 | DE08 | Dry eye | With/without brightness safeguard | Added | dry-eye/README.md; historical same-source paired reports. |
-| DE09 | Dry eye | With/without motion compensation | Missing | Controlled same-input on/off comparison has not been recovered. |
+| DE09 | Dry eye | With/without motion compensation | Added | experiments/README.md: controlled same-video correction-applied versus fixed-crop replay with unchanged production Java safeguards and exact-phone-crop control; decoder limitations documented. |
 | DE10 | Dry eye | Processing time | Missing | Existing exports record video duration, not elapsed processing time. |
 | DE11 | Dry eye | Original analysis report ZIPs | Added | dry-eye/phone-review-0918/analysis-report.zip; complete 55 MB user-approved export, 622 members, CRC and hashes checked. |
 | PT01 | Pterygium | Dataset distribution | Added | pterygium/dataset-splits.csv |
@@ -35,7 +35,7 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | PT06 | Pterygium | ROC-AUC curve | Missing | Per-image scores not recovered; final counts are insufficient. |
 | PT07 | Pterygium | Grad-CAM heatmaps | Added | pterygium/screenshots/README.md; four approved screenshots, two demonstrations; example-image attribution pending. |
 | PT08 | Pterygium | Previous/domain-adapted comparison | Added | pterygium/model-comparison.png; baseline is previous APK model. |
-| PT09 | Pterygium | Clear/blur/dark quality results | Partial | Historical quality-gate counts documented; controlled triplet missing. |
+| PT09 | Pterygium | Clear/blur/dark quality results | Added | experiments/quality-comparison.csv: controlled desktop reference/blur/dark triplets for four bundled images; 4/4 reference accepted, 0/4 in each degraded arm. Not an Android UI or clinical-cohort evaluation. |
 | PT10 | Pterygium | Model size | Added | pterygium/model-assets.json; measured current file bytes. |
 | PT11 | Pterygium | Inference time | Missing | Same-phone same-build measurement needed. |
 | APP01 | Application | Screenshots of all three modules | Added | Pterygium, keratoconus and dry-eye screenshot sets added (3/3 modules); dry-eye symptom summary included. |
@@ -48,7 +48,7 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | HW02 | Hardware | 3D attachment design | Added | ../smartkc/hardware/; CAD extents/hash record added. |
 | HW03 | Hardware | Component specifications | Partial | Supplied tables identify WS2812B ring, ATtiny85 Digispark board, PA12 head/base and PLA diffuser. Measured electrical conditions and independent printing-material verification remain missing. |
 | HW04 | Hardware | Individual and total costs | Added | hardware/cost-entry.csv and reported-costs.json: user-reported total INR 5654; printing and board/OTG grouped, receipts not supplied. |
-| HW05 | Hardware | Measured attachment dimensions | Partial | User confirms same STL designs printed at 100% scale; nominal CAD dimensions documented. Physical dimensions and print tolerances have not been measured. |
+| HW05 | Hardware | Measured attachment dimensions | Deferred | User excluded physical attachment measurement collection from current scope; same-design 100% scale confirmation and nominal STL dimensions remain recorded. |
 
 ## Current collection session
 
@@ -70,3 +70,9 @@ The user-reported pterygium built-in sample failure remains untriaged. The submi
 The user confirms that the printed parts are the same designs at 100% scale. Nominal geometry is documented; HW05 remains Partial specifically because it requests physical measurements.
 
 Latest originals: three full-resolution Placido photographs, three complete 0.9.4 phone-export ZIPs and the exact dry-eye MP4 are now added. KC01, KC10 and DE01 are Added. The dry-eye video hash matches; keratoconus photo-to-report hashes do not, so pairing remains unverified. The three supplied export capture IDs match the repeatability screenshot; these are not the older replay comparison captures.
+
+## Current scope and autonomous checks
+
+The user excluded physical attachment measurements and pterygium example-source follow-up from current work. HW05 is Deferred; source attribution remains unsupplied and is not represented as resolved. No new clinical label or image licence is inferred.
+
+[Additional experiments](experiments/README.md) complete the controlled motion-correction comparison and desktop clear/blur/dark quality comparison. The search for original training histories and prediction scores found none in the inspected locations; PT02, PT03 and PT06 remain Missing. No Android device is attached over debugging, so current smartphone timing and peak RAM await a connection. Existing software was not changed.

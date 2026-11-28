@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-28",
+  "method": "Existing production Python screening.assess_image_quality, no model fitting",
+  "scope": "Four bundled reference images and deterministic degradations; desktop quality-gate experiment, not an Android UI test or a clinical cohort.",
+  "blur": "Resize to 224x224, Gaussian radius 8 pixels, resize to source dimensions",
+  "darkness": "Multiply RGB intensity by 0.15",
+  "results": {
+    "reference": {
+      "n": 4,
+      "accepted": 4
+    },
+    "blurred": {
+      "n": 4,
+      "accepted": 0
+    },
+    "dark": {
+      "n": 4,
+      "accepted": 0
+    }
+  },
+  "limitations": "Python and Android use different grayscale/resampling/Laplacian implementations; these numbers are not phone pixel parity. No new eye media is generated for publication."
+}

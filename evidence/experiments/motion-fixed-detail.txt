@@ -1,0 +1,1 @@
+The ring pattern no longer matched the post-blink reference during the baseline at 1.63 seconds. No timing result.

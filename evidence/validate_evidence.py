@@ -17,7 +17,7 @@ def check(ok, description):
 
 rows = list(csv.DictReader((ROOT/'checklist.csv').open(encoding='utf-8')))
 check(len(rows) == 43 and len({r['id'] for r in rows}) == 43, '43 unique checklist requirements')
-check(set(r['status'] for r in rows) <= {'Added', 'Partial', 'Pending', 'Missing'}, 'Explicit status on every requirement')
+check(set(r['status'] for r in rows) <= {'Added', 'Partial', 'Pending', 'Missing', 'Deferred'}, 'Explicit status on every requirement')
 for p in ROOT.rglob('*.json'):
     json.loads(p.read_text(encoding='utf-8'))
 check(True, 'All JSON files parse')
@@ -99,6 +99,17 @@ exports = json.loads((ROOT/'keratoconus/phone-exports/index.json').read_text(enc
 check(len(exports['photos']) == len(exports['reports']) == 3, 'Three supplied photographs and three complete keratoconus exports indexed')
 for record in exports['photos']:
     check(hashlib.sha256((ROOT/record['file']).read_bytes()).hexdigest() == record['sha256'], 'Indexed original photo hash: '+record['file'])
+experiment_root = ROOT/'experiments'
+quality_rows = list(csv.DictReader((experiment_root/'quality-comparison.csv').open(encoding='utf-8')))
+check(len(quality_rows) == 12 and len({r['source'] for r in quality_rows}) == 4, 'Controlled quality experiment contains four matched reference/blur/dark triplets')
+for condition, expected in [('reference', 4), ('blurred', 0), ('dark', 0)]:
+    check(sum(r['condition'] == condition and r['accepted'] == 'True' for r in quality_rows) == expected, 'Controlled quality acceptance count: '+condition)
+motion = json.loads((experiment_root/'motion-comparison.json').read_text(encoding='utf-8'))
+check(motion['source_video_sha256'] == latest_report['source_sha256'] and motion['samples'] == 206, 'Motion comparison uses the same verified video and 206 sample requests')
+check(motion['results']['phone_exact']['interval_seconds'] == motion['results']['registered']['interval_seconds'] == 6.625, 'Exact phone replay control and recorded-correction arm reproduce the 6.625-second interval')
+check(motion['results']['fixed']['kind'] == 'INCONCLUSIVE' and motion['results']['fixed']['interval_seconds'] is None, 'Fixed-crop arm has no inferred interval')
+for mode in ['registered', 'fixed', 'phone_exact']:
+    check(len(list(csv.DictReader((experiment_root/f'motion-{mode}-trace.csv').open()))) == 206, 'Complete motion experiment trace: '+mode)
 result = {'date': '2026-11-28', 'scope': 'Evidence integrity only; not clinical validation or a new model evaluation', 'checklist_items': len(rows), 'status_counts': dict(collections.Counter(r['status'] for r in rows)), 'checks_passed': len(checks), 'checks': checks}
 (ROOT/'validation.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
 print(json.dumps({k:v for k,v in result.items() if k != 'checks'}, indent=2))
