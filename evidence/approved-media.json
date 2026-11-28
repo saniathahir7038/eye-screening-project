@@ -3,11 +3,17 @@
   "permission": {
     "public_repository_publication_confirmed_by_user": true,
     "confirmation_date": "2026-11-28",
-    "scope": "Listed module screenshots, approved dry-eye supplementary files/archive and the user-supplied non-identifying device-specifications screenshot.",
+    "scope": "Listed module screenshots, approved dry-eye supplementary files/archive, device-specifications screenshot and the approved three-module offline-test screenshot set.",
     "positive_example_source": "User will provide; attribution pending",
     "keratoconus_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026.",
     "dry_eye_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
-    "device_specifications_authorization_basis": "User supplied the non-identifying device-specifications screenshot in response to the request to add it to the ongoing public-repository evidence collection. No phone number, IMEI or unit serial is visible."
+    "device_specifications_authorization_basis": "User supplied the non-identifying device-specifications screenshot in response to the request to add it to the ongoing public-repository evidence collection. No phone number, IMEI or unit serial is visible.",
+    "offline_test_screenshot_set": {
+      "approved": true,
+      "date": "2026-11-28",
+      "scope": "Pterygium, keratoconus and dry-eye offline-test screenshots provided for this collection",
+      "basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
+    }
   },
   "interpretation": "Module demonstrations and existing research results, not new independent clinical cases. Pterygium clinical labels and source attribution remain unverified; keratoconus geometry remains assumed.",
   "app_version": "Not visible in supplied screenshots",
@@ -126,6 +132,16 @@
       "view": "device specifications",
       "publication_permission_confirmed": true,
       "publication_authorization_basis": "User supplied the non-identifying device-specifications screenshot in response to the request to add it to the ongoing public-repository evidence collection. No phone number, IMEI or unit serial is visible.",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "overall/offline-tests/pterygium-airplane-result.jpg",
+      "source_name": "Screenshot_2026-11-28-18-00-44-03_9406dc7ee9bb90de385bdf0b31381531.jpg",
+      "sha256": "3c8fbde494bfeff3247c9acc77d8f337af7f5a7ae09e05e20354e0d8e6821cec",
+      "bytes": 767211,
+      "module": "overall/offline-pterygium",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026.",
       "original_bytes_preserved": true
     }
   ],

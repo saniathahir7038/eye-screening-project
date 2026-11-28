@@ -1,0 +1,34 @@
+{
+  "received_date": "2026-11-28",
+  "scope": "Screenshot-based offline demonstration evidence; not instrumented network or execution verification",
+  "publication_permission_scope": "All three module offline-test screenshots in this collection",
+  "pterygium": {
+    "status": "Airplane-mode result screenshot received",
+    "screenshot": "pterygium-airplane-result.jpg",
+    "airplane_mode_icon_visible": true,
+    "wifi_off_independently_verified": false,
+    "fresh_analysis_start_to_finish_observed": false,
+    "screenshot_supplied_in_response_to_fresh_offline_rerun_instructions": true,
+    "result": "No visible pterygium pattern",
+    "score_displayed": 0.062,
+    "threshold_displayed": 0.168,
+    "input_dimensions_displayed": [
+      1082,
+      1442
+    ],
+    "brightness_displayed": 112.7,
+    "contrast_displayed": 59.2,
+    "sharpness_displayed": 2730.5,
+    "sample_selector_text": "Pterygium sample 1609",
+    "sample_button_success_established": false,
+    "app_version_visible": false,
+    "clinical_label_confirmed": false
+  },
+  "keratoconus": {
+    "status": "Pending offline rerun evidence"
+  },
+  "dry_eye": {
+    "status": "Pending offline rerun evidence"
+  },
+  "all_three_module_offline_tests_complete": false
+}

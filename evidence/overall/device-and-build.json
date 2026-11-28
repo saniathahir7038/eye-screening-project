@@ -9,7 +9,7 @@
   "cpu_by_module": null,
   "airplane_mode_test_recorded": false,
   "source_manifest_internet_permission": false,
-  "notes": "Source inspection of AndroidManifest.xml finds no INTERNET permission. This is architecture evidence, not a recorded airplane-mode test or a merged-APK permission audit. Video duration is not processing time.",
+  "notes": "The source AndroidManifest.xml has no INTERNET permission. A pterygium result screenshot with Airplane mode visible is recorded; start-to-finish execution and Wi-Fi state are not independently verified. Keratoconus and dry-eye offline demonstrations remain pending. Video duration is not processing time.",
   "latest_dry_eye_report_path": "dry-eye/phone-review-0918/report.json",
   "model_reported": "LE2101",
   "android_version_reported": "14",
@@ -28,5 +28,9 @@
       2
     ]
   },
-  "measurement_note": "These are device-settings specifications, not measured inference performance. RAM capacity is not peak app RAM usage. Android 14 shown here agrees with API 34 in the phone export."
+  "measurement_note": "These are device-settings specifications, not measured inference performance. RAM capacity is not peak app RAM usage. Android 14 shown here agrees with API 34 in the phone export.",
+  "airplane_mode_result_screenshots_recorded": [
+    "pterygium"
+  ],
+  "offline_three_module_demonstration_complete": false
 }

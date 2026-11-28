@@ -267,5 +267,13 @@
     "operation": "byte-for-byte copy",
     "publication_permission_confirmed": true,
     "publication_authorization_basis": "User supplied the non-identifying device-specifications screenshot in response to the request to add it to the ongoing public-repository evidence collection. No phone number, IMEI or unit serial is visible."
+  },
+  {
+    "file": "overall/offline-tests/pterygium-airplane-result.jpg",
+    "source_name": "Screenshot_2026-11-28-18-00-44-03_9406dc7ee9bb90de385bdf0b31381531.jpg",
+    "source_sha256": "3c8fbde494bfeff3247c9acc77d8f337af7f5a7ae09e05e20354e0d8e6821cec",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "publication_authorization_basis": "User explicitly approved this offline-test screenshot and the subsequent keratoconus/dry-eye screenshots for the three-module offline-test set on 28 November 2026."
   }
 ]
