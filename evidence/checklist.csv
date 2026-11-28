@@ -1,8 +1,8 @@
 id,module,requirement,status,evidence_or_next_action
-KC01,Keratoconus,Original Placido photographs,Pending,Local files; eye-media publication permission pending.
-KC02,Keratoconus,Segmented ring images,Pending,Local reports contain masks/crops; public images pending permission.
+KC01,Keratoconus,Original Placido photographs,Partial,keratoconus/screenshots/README.md shows the capture-review image; full-resolution original photograph still pending.
+KC02,Keratoconus,Segmented ring images,Pending,Capture-review photo and coverage text added; no separate segmentation mask/coloured overlay in this batch.
 KC03,Keratoconus,Detected ring counts,Added,keratoconus/Three-photo-comparison.json
-KC04,Keratoconus,Axial and tangential maps,Added,keratoconus/smartkc-reference-comparison.png; assumed geometry.
+KC04,Keratoconus,Axial and tangential maps,Added,Reference comparison and keratoconus/screenshots/README.md phone maps; assumed geometry.
 KC05,Keratoconus,Fit RMS and relative residual,Added,keratoconus/Three-photo-comparison.json; saved-mask replay.
 KC06,Keratoconus,Surface-point counts,Added,keratoconus/Three-photo-comparison.json
 KC07,Keratoconus,Pass/Retake quality assessment,Added,keratoconus/Three-photo-comparison.md; two pass / one flagged replay.
@@ -31,7 +31,7 @@ PT08,Pterygium,Previous/domain-adapted comparison,Added,pterygium/model-comparis
 PT09,Pterygium,Clear/blur/dark quality results,Partial,Historical quality-gate counts documented; controlled triplet missing.
 PT10,Pterygium,Model size,Added,pterygium/model-assets.json; measured current file bytes.
 PT11,Pterygium,Inference time,Missing,Same-phone same-build measurement needed.
-APP01,Application,Screenshots of all three modules,Partial,Pterygium result/heatmap pairs added. Keratoconus and dry-eye screenshot sets remain pending.
+APP01,Application,Screenshots of all three modules,Partial,Pterygium and keratoconus screenshot sets added (2/3 modules). Dry-eye screenshots remain pending.
 APP02,Application,Peak RAM by module,Missing,Phone measurement needed.
 APP03,Application,CPU usage (optional),Missing,Optional phone measurement.
 APP04,Application,Offline functionality tests,Partial,Local architecture/source manifest documented; airplane-mode run missing.

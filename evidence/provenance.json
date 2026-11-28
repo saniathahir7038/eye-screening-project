@@ -166,5 +166,41 @@
     "publication_permission_confirmed": true,
     "permission_date": "2026-11-28",
     "source_attribution_status": "User-described own-eye demonstration; no clinician-confirmed negative label"
+  },
+  {
+    "file": "keratoconus/screenshots/ring-coverage-review.jpg",
+    "source_name": "paper.ktc.ringcapture.jpg",
+    "source_sha256": "a0579e0f10f2d2df683f88cc2c54a3dbf34091742757d54912fa5020369a812f",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "publication_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026."
+  },
+  {
+    "file": "keratoconus/screenshots/axial-map.jpg",
+    "source_name": "paper.ktc.axial.jpg",
+    "source_sha256": "55a5aa4eba239d79a1a4a6884845581d4a9753af464cb0a104e17c64e0e35f22",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "publication_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026."
+  },
+  {
+    "file": "keratoconus/screenshots/tangential-map.jpg",
+    "source_name": "paper.ktc.tangential.jpg",
+    "source_sha256": "92e2564e82e10becbf7cea175cc21239c40f63a4515ffb105775e2d28abc7d8e",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "publication_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026."
+  },
+  {
+    "file": "keratoconus/screenshots/repeatability-summary.jpg",
+    "source_name": "paper.ktc.repeatability.jpg",
+    "source_sha256": "26e5969d3162f39006af1737ceb9ac99b2919bfea5328b2df01dede06e3e60ac",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "publication_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026."
   }
 ]

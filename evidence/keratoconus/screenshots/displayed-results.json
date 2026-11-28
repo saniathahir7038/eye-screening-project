@@ -1,0 +1,61 @@
+{
+  "received_date": "2026-11-28",
+  "source": "Manual transcription of supplied screenshots; not a new reconstruction or validation run",
+  "app_version": "Not visible in supplied screenshots",
+  "ring_coverage_review": {
+    "supported_directions": 346,
+    "total_directions": 360,
+    "displayed_percent": 96.1,
+    "limited_directions": 14,
+    "message": "The ring check found no large gaps. Generate maps to check the surface fit.",
+    "segmentation_label_mask_shown": false
+  },
+  "maps": {
+    "axial": "Phone calculation; experimental assumed distances",
+    "tangential": "Phone calculation; experimental assumed distances",
+    "colour_scale_displayed_D": [
+      25,
+      50,
+      "75+"
+    ],
+    "calibrated": false,
+    "capture_id_visible": false,
+    "fit_rms_visible": false,
+    "surface_points_visible": false
+  },
+  "repeatability": {
+    "captures": 3,
+    "reconstructions": 21,
+    "distance_offsets_mm": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "shared_ring_coverage_percent": 72.7,
+    "persistent_axial_area_percent_of_shared": 12.3,
+    "persistent_tangential_area_percent_of_shared": 5.0,
+    "heading": "Steep region found consistently",
+    "capture_short_ids": [
+      "301a18e0",
+      "68adf936",
+      "76890cd2"
+    ],
+    "capture_timestamps_displayed": [
+      "15 Nov 2026 11:31 am",
+      "15 Nov 2026 11:32 am",
+      "15 Nov 2026 11:05 am"
+    ],
+    "criteria": "Top 20% in every run and at least 8% above the median at the same normalized radial position",
+    "thresholds_clinically_validated": false
+  },
+  "limitations": [
+    "Directional ring coverage and shared map area use different denominators.",
+    "Screenshots do not establish that the capture-review and both maps share a source capture; relevant identifiers are not visible there.",
+    "Three captures and 21 reconstructions are not 21 independent patients.",
+    "No full-resolution original photo, separate segmentation mask or complete report ZIP is included in this screenshot batch."
+  ]
+}

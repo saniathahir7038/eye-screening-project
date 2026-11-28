@@ -61,7 +61,7 @@ for record in approved['screenshots']:
     approved_paths.add(p)
 restricted = [p for p in ROOT.rglob('*') if p.is_file() and p.suffix.lower() in {'.jpg', '.jpeg', '.mp4', '.bin', '.apk'}]
 check(all(p.resolve() in approved_paths for p in restricted), 'Only individually approved eye screenshots present; no other restricted media')
-check(len(approved_paths) == 4, 'Four approved screenshots represent two demonstrations')
+check(len(approved_paths) == len(approved['screenshots']) and len(approved_paths) > 0, 'Approved screenshot records are unique and match the files')
 result = {'date': '2026-11-28', 'scope': 'Evidence integrity only; not clinical validation or a new model evaluation', 'checklist_items': len(rows), 'status_counts': dict(collections.Counter(r['status'] for r in rows)), 'checks_passed': len(checks), 'checks': checks}
 (ROOT/'validation.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
 print(json.dumps({k:v for k,v in result.items() if k != 'checks'}, indent=2))

@@ -15,4 +15,4 @@ Reference sample maps originate from Microsoft and the contributors to [SmartKC]
 
 [Known-shape synthetic results](smartkc-known-shape-results.csv), contrast checks, distance sensitivity and detector stress CSVs record software behaviour on synthetic or saved inputs. Synthetic cases are not additional labelled patients. Reconstructed dioptres and dimensions depend on assumed geometry; they do not establish a measured corneal bulge, calibrated keratometry or a keratoconus diagnosis.
 
-Original eye media, segmentation screenshots and complete original export ZIPs remain local pending permission to publish. Numeric data alone does not reproduce the original segmentation inference.
+[Four phone screenshots](screenshots/README.md) now show capture review, axial/tangential maps and the contrast-qualified repeatability summary. The capture review is not a separate segmentation mask. Full-resolution originals, true segmentation masks and complete original export ZIPs remain pending. Numeric data alone does not reproduce the original segmentation inference.

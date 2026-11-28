@@ -1,5 +1,5 @@
 # Project evidence and progress
-Initial collection **26 November 2026**, updated **28 November 2026** with four approved pterygium demonstration screenshots. No new model training was performed. This folder documents an experimental prototype, with historical versions and software replays identified explicitly.
+Initial collection **26 November 2026**, updated **28 November 2026** with four pterygium and four keratoconus demonstration screenshots. No new model training was performed. This folder documents an experimental prototype, with historical versions and software replays identified explicitly.
 
 - [43-item progress tracker](PROGRESS.md) and [spreadsheet-friendly checklist](checklist.csv)
 - [Keratoconus maps, fit, repeatability and synthetic checks](keratoconus/README.md)
@@ -12,7 +12,7 @@ Initial collection **26 November 2026**, updated **28 November 2026** with four 
 ## Interpretation
 Keratoconus results show ring processing and experimental reconstruction under assumed geometry. Dry-eye results show image-signal timing after a candidate blink. Pterygium metrics describe exploratory dataset tests. These are distinct evidence types; they do not establish clinical diagnosis or a common accuracy percentage.
 
-[Four pterygium screenshots](pterygium/screenshots/README.md) are included with user-confirmed publication permission; the example-image source/credit is pending. Other personal eye photos, videos, screenshots and complete media-bearing ZIPs remain local pending publication permission. Numeric-only report ZIPs in dry-eye/ are explicitly labelled extracts and do not replace complete reproducibility exports. Files already present in the original repository remain subject to their existing licences.
+[Pterygium screenshots](pterygium/screenshots/README.md) and [keratoconus screenshots](keratoconus/screenshots/README.md) are included in the user-authorized public evidence collection; the pterygium example-image source/credit remains pending. Other personal eye photos, videos, screenshots and complete media-bearing ZIPs remain local pending publication permission. Numeric-only report ZIPs in dry-eye/ are explicitly labelled extracts and do not replace complete reproducibility exports. Files already present in the original repository remain subject to their existing licences.
 
 ## Next collection order
 1. Confirm permission for public eye media, then select originals, masks, result screenshots and complete exports.

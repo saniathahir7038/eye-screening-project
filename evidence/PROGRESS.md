@@ -1,15 +1,15 @@
 # Evidence progress — 28 November 2026
 
-**Added: 18**, **Partial: 10**, **Pending: 6**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 18**, **Partial: 11**, **Pending: 5**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
 Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
 
 | ID | Module | Evidence requested | Status | Evidence / next action |
 |---|---|---|---|---|
-| KC01 | Keratoconus | Original Placido photographs | Pending | Local files; eye-media publication permission pending. |
-| KC02 | Keratoconus | Segmented ring images | Pending | Local reports contain masks/crops; public images pending permission. |
+| KC01 | Keratoconus | Original Placido photographs | Partial | keratoconus/screenshots/README.md shows the capture-review image; full-resolution original photograph still pending. |
+| KC02 | Keratoconus | Segmented ring images | Pending | Capture-review photo and coverage text added; no separate segmentation mask/coloured overlay in this batch. |
 | KC03 | Keratoconus | Detected ring counts | Added | keratoconus/Three-photo-comparison.json |
-| KC04 | Keratoconus | Axial and tangential maps | Added | keratoconus/smartkc-reference-comparison.png; assumed geometry. |
+| KC04 | Keratoconus | Axial and tangential maps | Added | Reference comparison and keratoconus/screenshots/README.md phone maps; assumed geometry. |
 | KC05 | Keratoconus | Fit RMS and relative residual | Added | keratoconus/Three-photo-comparison.json; saved-mask replay. |
 | KC06 | Keratoconus | Surface-point counts | Added | keratoconus/Three-photo-comparison.json |
 | KC07 | Keratoconus | Pass/Retake quality assessment | Added | keratoconus/Three-photo-comparison.md; two pass / one flagged replay. |
@@ -38,7 +38,7 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | PT09 | Pterygium | Clear/blur/dark quality results | Partial | Historical quality-gate counts documented; controlled triplet missing. |
 | PT10 | Pterygium | Model size | Added | pterygium/model-assets.json; measured current file bytes. |
 | PT11 | Pterygium | Inference time | Missing | Same-phone same-build measurement needed. |
-| APP01 | Application | Screenshots of all three modules | Partial | Pterygium result/heatmap pairs added. Keratoconus and dry-eye screenshot sets remain pending. |
+| APP01 | Application | Screenshots of all three modules | Partial | Pterygium and keratoconus screenshot sets added (2/3 modules). Dry-eye screenshots remain pending. |
 | APP02 | Application | Peak RAM by module | Missing | Phone measurement needed. |
 | APP03 | Application | CPU usage (optional) | Missing | Optional phone measurement. |
 | APP04 | Application | Offline functionality tests | Partial | Local architecture/source manifest documented; airplane-mode run missing. |
@@ -52,13 +52,13 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 
 ## Current collection session
 
-Paper work is paused. Four pterygium screenshots were received, reviewed and approved for public publication on 28 November 2026. PT07 is Added; APP01 is Partial because the other two module screenshot sets are still missing. The pterygium example's source/credit is pending. Own-eye screenshots are demonstration inputs with no verified clinical label. No independent accuracy sample has been added to the historic metrics.
+Paper work is paused. Four pterygium screenshots and four keratoconus screenshots are included as of 28 November 2026. PT07 is Added; APP01 is Partial with 2/3 modules documented. KC01 is Partial because the capture review is a screenshot rather than the full-resolution original. KC02 remains Pending: the submitted ring image is not a separate segmentation mask. The pterygium example's source/credit is pending. Own-eye screenshots are demonstration inputs with no verified clinical label. No independent accuracy sample has been added to the historic metrics.
 
 ### Collection order
 
 1. Pterygium result and heatmap pairs: **received and added**. Source/credit for example A remains pending.
-2. Next: keratoconus input/ring overlay, axial map, tangential map and repeatability-summary screenshots. Use saved successful captures; no new capture is required for this demonstration step.
-3. Dry-eye video-result/quality screenshots and source-linked exported analysis report.
+2. Keratoconus capture review, axial map, tangential map and repeatability summary: **received and added (4/4)**. True segmentation image, original photo and complete report ZIP remain pending.
+3. **Next: dry-eye video-result/quality screenshots** and the source-linked exported analysis report. Use an existing analysed clip; no new recording is required for the demonstration step.
 4. Phone specifications, offline demonstration and performance measurements.
 5. Assembled hardware photographs, physical dimensions and actual costs.
 6. Recover missing training histories and prediction scores, and run the remaining controlled comparisons where feasible.
