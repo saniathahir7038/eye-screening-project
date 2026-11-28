@@ -3,10 +3,11 @@
   "permission": {
     "public_repository_publication_confirmed_by_user": true,
     "confirmation_date": "2026-11-28",
-    "scope": "Listed pterygium, keratoconus and dry-eye screenshots and explicitly approved dry-eye symptom text and archive; see each record.",
+    "scope": "Listed module screenshots, approved dry-eye supplementary files/archive and the user-supplied non-identifying device-specifications screenshot.",
     "positive_example_source": "User will provide; attribution pending",
     "keratoconus_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026.",
-    "dry_eye_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026."
+    "dry_eye_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
+    "device_specifications_authorization_basis": "User supplied the non-identifying device-specifications screenshot in response to the request to add it to the ongoing public-repository evidence collection. No phone number, IMEI or unit serial is visible."
   },
   "interpretation": "Module demonstrations and existing research results, not new independent clinical cases. Pterygium clinical labels and source attribution remain unverified; keratoconus geometry remains assumed.",
   "app_version": "Not visible in supplied screenshots",
@@ -114,6 +115,17 @@
       "module": "dry-eye",
       "publication_permission_confirmed": true,
       "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "overall/device-specifications.jpg",
+      "source_name": "paper.sys.specs.jpg",
+      "sha256": "bcb57f0f96dfdea73651755fcb78fe943389d8eafe4e626595a265f64c84bb7a",
+      "bytes": 181159,
+      "module": "overall",
+      "view": "device specifications",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User supplied the non-identifying device-specifications screenshot in response to the request to add it to the ongoing public-repository evidence collection. No phone number, IMEI or unit serial is visible.",
       "original_bytes_preserved": true
     }
   ],

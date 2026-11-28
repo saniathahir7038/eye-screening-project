@@ -259,5 +259,13 @@
     "source_sha256": "c3010814366b62ae070c6ebaed7b5ef440556c68561d6dc7c5ecd5eabb68bd2d",
     "operation": "byte-for-byte copy",
     "note": "Exact member extracted from the separately recorded original export ZIP"
+  },
+  {
+    "file": "overall/device-specifications.jpg",
+    "source_name": "paper.sys.specs.jpg",
+    "source_sha256": "bcb57f0f96dfdea73651755fcb78fe943389d8eafe4e626595a265f64c84bb7a",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "publication_authorization_basis": "User supplied the non-identifying device-specifications screenshot in response to the request to add it to the ongoing public-repository evidence collection. No phone number, IMEI or unit serial is visible."
   }
 ]

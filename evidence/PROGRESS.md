@@ -1,6 +1,6 @@
 # Evidence progress — 28 November 2026
 
-**Added: 20**, **Partial: 10**, **Pending: 4**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 21**, **Partial: 9**, **Pending: 4**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
 Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
 
@@ -43,7 +43,7 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | APP03 | Application | CPU usage (optional) | Missing | Optional phone measurement. |
 | APP04 | Application | Offline functionality tests | Partial | Local architecture/source manifest documented; airplane-mode run missing. |
 | APP05 | Application | Quality rejection rates by module | Partial | Convenience-mask and historical gate counts exist; common-cohort study missing. |
-| APP06 | Application | Smartphone specifications | Partial | Device/API from exports; actual RAM and verified processor missing. |
+| APP06 | Application | Smartphone specifications | Added | overall/device-specifications.jpg and device-and-build.json: OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14. |
 | HW01 | Hardware | Assembled-device photographs | Pending | Need actual assembled photos and publication permission. |
 | HW02 | Hardware | 3D attachment design | Added | ../smartkc/hardware/; CAD extents/hash record added. |
 | HW03 | Hardware | Component specifications | Partial | Upstream design specified; actual fitted components not independently verified. |
@@ -52,14 +52,14 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 
 ## Current collection session
 
-Paper work remains paused. Screenshot collection is complete for all three modules: four pterygium screens, four keratoconus screens and two dry-eye screens. The dry-eye set also includes the user-approved unscored symptom text and complete 0.9.18 export ZIP. APP01 and DE11 are Added. The new report uses the same saved video and byte-identical trace as the prior 0.9.17 record; it does not increase the independent video/patient count. Pterygium example-image source/credit remains pending.
+Paper work remains paused. Screenshot collection is complete for all three modules: four pterygium screens, four keratoconus screens and two dry-eye screens. The dry-eye set also includes the user-approved unscored symptom text and complete 0.9.18 export ZIP. APP01 and DE11 are Added. Device specifications are now documented from the supplied settings screenshot, and APP06 is Added. The new report uses the same saved video and byte-identical trace as the prior 0.9.17 record; it does not increase the independent video/patient count. Pterygium example-image source/credit remains pending.
 
 ### Collection order
 
 1. Pterygium result and heatmap pairs: **received and added (4/4)**.
 2. Keratoconus capture review, axial/tangential maps and repeatability: **received and added (4/4)**. Original photo and true segmentation mask remain pending.
 3. Dry-eye preview/result, symptom summary and complete analysis ZIP: **received and added**. Original video and separate segmentation-label output remain pending.
-4. **Next: phone specifications** (model, actual RAM, Android version; processor if displayed), then recorded offline demonstration and performance measurements.
+4. Phone specifications: **received and added** (OnePlus 9R LE2101, Snapdragon 870, 8 GB RAM, Android 14). **Next: recorded offline demonstration**, then performance measurements.
 5. Assembled hardware photographs, physical dimensions and actual costs.
 6. Recover missing training histories/prediction scores and run the remaining controlled comparisons where feasible.
 

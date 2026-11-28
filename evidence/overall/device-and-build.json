@@ -1,14 +1,32 @@
 {
   "source_build_version": "0.9.18-dry-eye-review",
   "latest_dry_eye_report_version": "0.9.18-dry-eye-review",
-  "device_reported": "OnePlus LE2101 (user identifies OnePlus 9R)",
+  "device_reported": "OnePlus 9R",
   "android_api_reported": 34,
-  "ram_gb": null,
-  "processor_verified": null,
+  "ram_gb": 8,
+  "processor_verified": "Qualcomm Snapdragon 870, octa-core (displayed in supplied device-settings screenshot)",
   "peak_ram_by_module": null,
   "cpu_by_module": null,
   "airplane_mode_test_recorded": false,
   "source_manifest_internet_permission": false,
   "notes": "Source inspection of AndroidManifest.xml finds no INTERNET permission. This is architecture evidence, not a recorded airplane-mode test or a merged-APK permission audit. Video duration is not processing time.",
-  "latest_dry_eye_report_path": "dry-eye/phone-review-0918/report.json"
+  "latest_dry_eye_report_path": "dry-eye/phone-review-0918/report.json",
+  "model_reported": "LE2101",
+  "android_version_reported": "14",
+  "device_specification_evidence": "overall/device-specifications.jpg",
+  "device_specifications_recorded_date": "2026-11-28",
+  "storage_capacity_gb_displayed": 128,
+  "battery_capacity_mah_displayed": 4500,
+  "battery_capacity_is_measured": false,
+  "screen_size_cm_displayed": 16.64,
+  "camera_megapixels_displayed": {
+    "front": 16,
+    "rear": [
+      48,
+      16,
+      5,
+      2
+    ]
+  },
+  "measurement_note": "These are device-settings specifications, not measured inference performance. RAM capacity is not peak app RAM usage. Android 14 shown here agrees with API 34 in the phone export."
 }
