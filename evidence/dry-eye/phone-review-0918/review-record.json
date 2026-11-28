@@ -1,0 +1,53 @@
+{
+  "received_date": "2026-11-28",
+  "source": "Values transcribed from submitted screens and symptom text, cross-checked against exact report members",
+  "app_version": "0.9.18-dry-eye-review",
+  "device": "OnePlus LE2101",
+  "android_api": 34,
+  "source_video_sha256": "c69a4a29b0a4be28d481375585f8723c6302b2464a0be4df41a4be5003181970",
+  "source_video_bytes": 43862364,
+  "source_video_duration_seconds": 25.728,
+  "result": "EARLY_SIGNAL_CHANGE",
+  "interval_seconds_exact": 6.625,
+  "interval_seconds_displayed": 6.63,
+  "candidate_blink_seconds": 1.0,
+  "exported_samples": 206,
+  "samples_used_for_interval": 57,
+  "used_sample_first_requested_ms": 1125.0,
+  "used_sample_last_requested_ms": 8125.0,
+  "same_source_as_prior_0917": true,
+  "trace_byte_identical_to_prior_0917": true,
+  "independent_new_video_case": false,
+  "processing_time_seconds": null,
+  "symptom_review": {
+    "eye": "Right eye (as stated in supplied text)",
+    "period": "Past seven days",
+    "dry_or_gritty": "Occasionally",
+    "burning_or_stinging": "Occasionally",
+    "blur_clears_after_blink": "Occasionally",
+    "heading": "Early ring change observed",
+    "frequent_symptoms_reported": false,
+    "unscored": true,
+    "validated_questionnaire": false,
+    "source_replacement_character_count": 3
+  },
+  "archive": {
+    "bytes": 55008457,
+    "members": 622,
+    "member_extensions": {
+      ".png": 207,
+      ".jpg": 206,
+      ".json": 1,
+      ".bin": 206,
+      ".txt": 1,
+      ".csv": 1
+    },
+    "original_video_included": false
+  },
+  "limitations": [
+    "Ring-signal change is not a diagnosis or clinically validated NIBUT.",
+    "Video duration and requested sample timing are not elapsed processing time.",
+    "The synthetic-sample control is visible in the progress screenshot but does not establish that this source was a synthetic sample.",
+    "No separate ring-segmentation label image is included; anchor image and aligned crops are not segmentation ground truth."
+  ]
+}

@@ -3,9 +3,10 @@
   "permission": {
     "public_repository_publication_confirmed_by_user": true,
     "confirmation_date": "2026-11-28",
-    "scope": "Listed pterygium and keratoconus screenshots; see individual authorization basis.",
+    "scope": "Listed pterygium, keratoconus and dry-eye screenshots and explicitly approved dry-eye symptom text and archive; see each record.",
     "positive_example_source": "User will provide; attribution pending",
-    "keratoconus_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026."
+    "keratoconus_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026.",
+    "dry_eye_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026."
   },
   "interpretation": "Module demonstrations and existing research results, not new independent clinical cases. Pterygium clinical labels and source attribution remain unverified; keratoconus geometry remains assumed.",
   "app_version": "Not visible in supplied screenshots",
@@ -94,7 +95,63 @@
       "publication_permission_confirmed": true,
       "publication_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026.",
       "original_bytes_preserved": true
+    },
+    {
+      "file": "dry-eye/phone-review-0918/result.jpg",
+      "source_name": "paper.des.result.jpg",
+      "sha256": "03af5a513ef8f0266a2bc8049070086d173df7ab1f1ba751326aafe72b07b4d0",
+      "bytes": 569775,
+      "module": "dry-eye",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "dry-eye/phone-review-0918/video-preview.jpg",
+      "source_name": "paper.des.vdopreview.jpg",
+      "sha256": "920a5e453e2f3248c10edef7d943f3328534132c4438a69112f2ea7851cd7a7a",
+      "bytes": 528935,
+      "module": "dry-eye",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
+      "original_bytes_preserved": true
     }
   ],
-  "collection_updated": "2026-11-28"
+  "collection_updated": "2026-11-28",
+  "supplementary_files": [
+    {
+      "file": "dry-eye/phone-review-0918/symptom-summary.txt",
+      "source_name": "paper.des.symptomsummary.txt",
+      "sha256": "71d4c2dd43563027f54e10f9b9400d0248acc79b0b364811725498b4ad5c7661",
+      "bytes": 857,
+      "module": "dry-eye",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
+      "original_bytes_preserved": true
+    }
+  ],
+  "archives": [
+    {
+      "file": "dry-eye/phone-review-0918/analysis-report.zip",
+      "source_name": "paper.des.analysis.zip",
+      "sha256": "97a43078443bac4be0b129d92b1c590188b3807609da26f9631f448d1f7f5add",
+      "bytes": 55008457,
+      "module": "dry-eye",
+      "publication_permission_confirmed": true,
+      "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026.",
+      "original_bytes_preserved": true,
+      "contains_eye_media": true,
+      "contains_original_video": false,
+      "member_count": 622,
+      "uncompressed_bytes": 59014471,
+      "member_extensions": {
+        ".png": 207,
+        ".jpg": 206,
+        ".json": 1,
+        ".bin": 206,
+        ".txt": 1,
+        ".csv": 1
+      }
+    }
+  ]
 }

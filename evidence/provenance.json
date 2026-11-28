@@ -202,5 +202,62 @@
     "publication_permission_confirmed": true,
     "permission_date": "2026-11-28",
     "publication_authorization_basis": "User explicitly approved publication of all four keratoconus screenshots to Sania's public GitHub repository on 28 November 2026."
+  },
+  {
+    "file": "dry-eye/phone-review-0918/result.jpg",
+    "source_name": "paper.des.result.jpg",
+    "source_sha256": "03af5a513ef8f0266a2bc8049070086d173df7ab1f1ba751326aafe72b07b4d0",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026."
+  },
+  {
+    "file": "dry-eye/phone-review-0918/video-preview.jpg",
+    "source_name": "paper.des.vdopreview.jpg",
+    "source_sha256": "920a5e453e2f3248c10edef7d943f3328534132c4438a69112f2ea7851cd7a7a",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026."
+  },
+  {
+    "file": "dry-eye/phone-review-0918/symptom-summary.txt",
+    "source_name": "paper.des.symptomsummary.txt",
+    "source_sha256": "71d4c2dd43563027f54e10f9b9400d0248acc79b0b364811725498b4ad5c7661",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026."
+  },
+  {
+    "file": "dry-eye/phone-review-0918/analysis-report.zip",
+    "source_name": "paper.des.analysis.zip",
+    "source_sha256": "97a43078443bac4be0b129d92b1c590188b3807609da26f9631f448d1f7f5add",
+    "operation": "byte-for-byte copy",
+    "publication_permission_confirmed": true,
+    "permission_date": "2026-11-28",
+    "publication_authorization_basis": "User explicitly approved publishing both dry-eye screenshots, the symptom-summary text and the complete 55 MB analysis ZIP including embedded eye frames/crops on 28 November 2026."
+  },
+  {
+    "file": "dry-eye/phone-review-0918/report.json",
+    "source_name": "paper.des.analysis.zip::report.json",
+    "source_sha256": "2f6b4d21c595acfc119f4d24fc3e2bf3a31c2eb88caa110340636e44cccb8f09",
+    "operation": "byte-for-byte copy",
+    "note": "Exact member extracted from the separately recorded original export ZIP"
+  },
+  {
+    "file": "dry-eye/phone-review-0918/trace.csv",
+    "source_name": "paper.des.analysis.zip::trace.csv",
+    "source_sha256": "967534833a2c776bb763d65a257e8ee5d867b6aace346512fda5ac2b063d1a58",
+    "operation": "byte-for-byte copy",
+    "note": "Exact member extracted from the separately recorded original export ZIP"
+  },
+  {
+    "file": "dry-eye/phone-review-0918/summary.txt",
+    "source_name": "paper.des.analysis.zip::summary.txt",
+    "source_sha256": "c3010814366b62ae070c6ebaed7b5ef440556c68561d6dc7c5ecd5eabb68bd2d",
+    "operation": "byte-for-byte copy",
+    "note": "Exact member extracted from the separately recorded original export ZIP"
   }
 ]

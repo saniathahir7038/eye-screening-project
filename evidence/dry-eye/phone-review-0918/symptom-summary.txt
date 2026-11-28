@@ -1,0 +1,18 @@
+Dry-eye prototype review
+Right eye
+App version 0.9.18-dry-eye-review
+
+Early ring change observed
+No frequent symptoms were reported. The video change could reflect tear-film, focus, lighting or eye-position changes. Its cause is unconfirmed.
+
+Symptoms during the past seven days
+Dry or gritty feeling � Occasionally
+Burning or stinging � Occasionally
+Vision briefly blurs and clears after blinking � Occasionally
+
+Video result EARLY_SIGNAL_CHANGE
+Estimated blink reopening 1.00 seconds into video
+Time until ring-signal change 6.63 seconds
+Sustained reflected-ring edge-signal reduction. Focus, motion, illumination and tear-film changes can all contribute. This is an experimental image-signal interval, not clinically validated NIBUT or a dry-eye diagnosis.
+
+The checklist is unscored. This prototype has no established clinical diagnostic accuracy.

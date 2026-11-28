@@ -9,17 +9,17 @@ KC07,Keratoconus,Pass/Retake quality assessment,Added,keratoconus/Three-photo-co
 KC08,Keratoconus,Processing time,Partial,Historical phone times included; same-build benchmark missing.
 KC09,Keratoconus,Desktop versus Android maps,Added,keratoconus/smartkc-reference-comparison.csv; rendered-rank comparison only.
 KC10,Keratoconus,Original exported report ZIPs,Pending,"Original ZIPs local; numerical extracts published, media permission pending."
-DE01,Dry eye,Original Placido videos,Pending,Original source local; publication permission pending.
-DE02,Dry eye,Ring segmentation results,Partial,Anchor ring counts included; segmentation images pending permission.
+DE01,Dry eye,Original Placido videos,Pending,Video-preview screenshot and complete crop/preview report added; original MP4 not included and still pending.
+DE02,Dry eye,Ring segmentation results,Partial,0.9.18 anchor ring count and aligned crops included; no separate segmentation label image in supplied ZIP.
 DE03,Dry eye,Blink timestamps,Added,dry-eye/similarity-0917/report.json; candidate reopening at 1 s.
 DE04,Dry eye,Motion/correlation measurements,Added,dry-eye/similarity-0917/trace.csv
 DE05,Dry eye,Brightness measurements,Added,dry-eye/similarity-0917/trace.csv
 DE06,Dry eye,Ring-signal intervals,Added,dry-eye/results-summary.json; 6.625 s signal interval.
-DE07,Dry eye,Partial/Inconclusive/Usable quality,Partial,Partial and successful-change reports added; full status demonstration pending.
+DE07,Dry eye,Partial/Inconclusive/Usable quality,Partial,Partial numeric report plus successful 0.9.18 result screenshot added; full status demonstration still incomplete.
 DE08,Dry eye,With/without brightness safeguard,Added,dry-eye/README.md; historical same-source paired reports.
 DE09,Dry eye,With/without motion compensation,Missing,Controlled same-input on/off comparison has not been recovered.
 DE10,Dry eye,Processing time,Missing,"Existing exports record video duration, not elapsed processing time."
-DE11,Dry eye,Original analysis report ZIPs,Pending,Local originals retained; numerical-only ZIPs supplied separately.
+DE11,Dry eye,Original analysis report ZIPs,Added,"dry-eye/phone-review-0918/analysis-report.zip; complete 55 MB user-approved export, 622 members, CRC and hashes checked."
 PT01,Pterygium,Dataset distribution,Added,pterygium/dataset-splits.csv
 PT02,Pterygium,Training/validation accuracy curves,Missing,Historical training history not recovered; do not reconstruct from final accuracy.
 PT03,Pterygium,Training/validation loss curves,Missing,Historical training history not recovered.
@@ -31,7 +31,7 @@ PT08,Pterygium,Previous/domain-adapted comparison,Added,pterygium/model-comparis
 PT09,Pterygium,Clear/blur/dark quality results,Partial,Historical quality-gate counts documented; controlled triplet missing.
 PT10,Pterygium,Model size,Added,pterygium/model-assets.json; measured current file bytes.
 PT11,Pterygium,Inference time,Missing,Same-phone same-build measurement needed.
-APP01,Application,Screenshots of all three modules,Partial,Pterygium and keratoconus screenshot sets added (2/3 modules). Dry-eye screenshots remain pending.
+APP01,Application,Screenshots of all three modules,Added,"Pterygium, keratoconus and dry-eye screenshot sets added (3/3 modules); dry-eye symptom summary included."
 APP02,Application,Peak RAM by module,Missing,Phone measurement needed.
 APP03,Application,CPU usage (optional),Missing,Optional phone measurement.
 APP04,Application,Offline functionality tests,Partial,Local architecture/source manifest documented; airplane-mode run missing.

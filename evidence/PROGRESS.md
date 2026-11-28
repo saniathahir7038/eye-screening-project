@@ -1,6 +1,6 @@
 # Evidence progress — 28 November 2026
 
-**Added: 18**, **Partial: 11**, **Pending: 5**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
+**Added: 20**, **Partial: 10**, **Pending: 4**, **Missing: 9**. Total: 43 checklist items. These counts track evidence coverage, not app completion or clinical accuracy.
 
 Added = requested evidence is present with its stated scope. Partial = some evidence exists but part of the requested experiment is missing. Pending = local media/selection/publication decision required. Missing = not recovered or not measured.
 
@@ -16,17 +16,17 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | KC08 | Keratoconus | Processing time | Partial | Historical phone times included; same-build benchmark missing. |
 | KC09 | Keratoconus | Desktop versus Android maps | Added | keratoconus/smartkc-reference-comparison.csv; rendered-rank comparison only. |
 | KC10 | Keratoconus | Original exported report ZIPs | Pending | Original ZIPs local; numerical extracts published, media permission pending. |
-| DE01 | Dry eye | Original Placido videos | Pending | Original source local; publication permission pending. |
-| DE02 | Dry eye | Ring segmentation results | Partial | Anchor ring counts included; segmentation images pending permission. |
+| DE01 | Dry eye | Original Placido videos | Pending | Video-preview screenshot and complete crop/preview report added; original MP4 not included and still pending. |
+| DE02 | Dry eye | Ring segmentation results | Partial | 0.9.18 anchor ring count and aligned crops included; no separate segmentation label image in supplied ZIP. |
 | DE03 | Dry eye | Blink timestamps | Added | dry-eye/similarity-0917/report.json; candidate reopening at 1 s. |
 | DE04 | Dry eye | Motion/correlation measurements | Added | dry-eye/similarity-0917/trace.csv |
 | DE05 | Dry eye | Brightness measurements | Added | dry-eye/similarity-0917/trace.csv |
 | DE06 | Dry eye | Ring-signal intervals | Added | dry-eye/results-summary.json; 6.625 s signal interval. |
-| DE07 | Dry eye | Partial/Inconclusive/Usable quality | Partial | Partial and successful-change reports added; full status demonstration pending. |
+| DE07 | Dry eye | Partial/Inconclusive/Usable quality | Partial | Partial numeric report plus successful 0.9.18 result screenshot added; full status demonstration still incomplete. |
 | DE08 | Dry eye | With/without brightness safeguard | Added | dry-eye/README.md; historical same-source paired reports. |
 | DE09 | Dry eye | With/without motion compensation | Missing | Controlled same-input on/off comparison has not been recovered. |
 | DE10 | Dry eye | Processing time | Missing | Existing exports record video duration, not elapsed processing time. |
-| DE11 | Dry eye | Original analysis report ZIPs | Pending | Local originals retained; numerical-only ZIPs supplied separately. |
+| DE11 | Dry eye | Original analysis report ZIPs | Added | dry-eye/phone-review-0918/analysis-report.zip; complete 55 MB user-approved export, 622 members, CRC and hashes checked. |
 | PT01 | Pterygium | Dataset distribution | Added | pterygium/dataset-splits.csv |
 | PT02 | Pterygium | Training/validation accuracy curves | Missing | Historical training history not recovered; do not reconstruct from final accuracy. |
 | PT03 | Pterygium | Training/validation loss curves | Missing | Historical training history not recovered. |
@@ -38,7 +38,7 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 | PT09 | Pterygium | Clear/blur/dark quality results | Partial | Historical quality-gate counts documented; controlled triplet missing. |
 | PT10 | Pterygium | Model size | Added | pterygium/model-assets.json; measured current file bytes. |
 | PT11 | Pterygium | Inference time | Missing | Same-phone same-build measurement needed. |
-| APP01 | Application | Screenshots of all three modules | Partial | Pterygium and keratoconus screenshot sets added (2/3 modules). Dry-eye screenshots remain pending. |
+| APP01 | Application | Screenshots of all three modules | Added | Pterygium, keratoconus and dry-eye screenshot sets added (3/3 modules); dry-eye symptom summary included. |
 | APP02 | Application | Peak RAM by module | Missing | Phone measurement needed. |
 | APP03 | Application | CPU usage (optional) | Missing | Optional phone measurement. |
 | APP04 | Application | Offline functionality tests | Partial | Local architecture/source manifest documented; airplane-mode run missing. |
@@ -52,17 +52,17 @@ Added = requested evidence is present with its stated scope. Partial = some evid
 
 ## Current collection session
 
-Paper work is paused. Four pterygium screenshots and four keratoconus screenshots are included as of 28 November 2026. PT07 is Added; APP01 is Partial with 2/3 modules documented. KC01 is Partial because the capture review is a screenshot rather than the full-resolution original. KC02 remains Pending: the submitted ring image is not a separate segmentation mask. The pterygium example's source/credit is pending. Own-eye screenshots are demonstration inputs with no verified clinical label. No independent accuracy sample has been added to the historic metrics.
+Paper work remains paused. Screenshot collection is complete for all three modules: four pterygium screens, four keratoconus screens and two dry-eye screens. The dry-eye set also includes the user-approved unscored symptom text and complete 0.9.18 export ZIP. APP01 and DE11 are Added. The new report uses the same saved video and byte-identical trace as the prior 0.9.17 record; it does not increase the independent video/patient count. Pterygium example-image source/credit remains pending.
 
 ### Collection order
 
-1. Pterygium result and heatmap pairs: **received and added**. Source/credit for example A remains pending.
-2. Keratoconus capture review, axial map, tangential map and repeatability summary: **received and added (4/4)**. True segmentation image, original photo and complete report ZIP remain pending.
-3. **Next: dry-eye video-result/quality screenshots** and the source-linked exported analysis report. Use an existing analysed clip; no new recording is required for the demonstration step.
-4. Phone specifications, offline demonstration and performance measurements.
+1. Pterygium result and heatmap pairs: **received and added (4/4)**.
+2. Keratoconus capture review, axial/tangential maps and repeatability: **received and added (4/4)**. Original photo and true segmentation mask remain pending.
+3. Dry-eye preview/result, symptom summary and complete analysis ZIP: **received and added**. Original video and separate segmentation-label output remain pending.
+4. **Next: phone specifications** (model, actual RAM, Android version; processor if displayed), then recorded offline demonstration and performance measurements.
 5. Assembled hardware photographs, physical dimensions and actual costs.
-6. Recover missing training histories and prediction scores, and run the remaining controlled comparisons where feasible.
+6. Recover missing training histories/prediction scores and run the remaining controlled comparisons where feasible.
 
-### Open software issue
+### Open software issues
 
-The user reports that selecting built-in pterygium samples exits the module to the home screen. This is untriaged and not independently reproduced. No sample-path pass is claimed. See [known issues](overall/KNOWN-ISSUES.md).
+The user-reported pterygium built-in sample failure remains untriaged. The submitted symptom text also has replacement characters in three answer separators. See [known issues](overall/KNOWN-ISSUES.md). Neither issue is fixed by this evidence upload.

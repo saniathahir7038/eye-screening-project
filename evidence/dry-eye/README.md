@@ -1,5 +1,5 @@
 # Dry-eye evidence
-Existing phone exports; images/video/registration binary crops have been excluded from this public evidence collection. Original ZIP filenames and hashes are recorded in ../provenance.json. The numeric files are exact extracted files, not newly simulated reports.
+Historical numerical extracts are retained below. The explicitly user-approved [0.9.18 phone review](phone-review-0918/README.md) now adds screenshots, symptom text and the complete media-bearing analysis ZIP. The original video is not included. Original ZIP filenames and hashes are recorded in ../provenance.json. The numeric files are exact extracted files, not newly simulated reports.
 
 ## Successful similarity-tracking report
 [Report](similarity-0917/report.json), [trace](similarity-0917/trace.csv), [summary](similarity-0917/summary.txt).

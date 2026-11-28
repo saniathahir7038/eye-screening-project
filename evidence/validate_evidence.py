@@ -6,6 +6,7 @@ import hashlib
 import json
 import re
 import zipfile
+from pathlib import PurePosixPath
 
 ROOT = Path(__file__).resolve().parent
 checks = []
@@ -52,7 +53,7 @@ for p in ROOT.rglob('*.md'):
                 continue  # This report is written after all input checks pass.
             check((p.parent/target.split('#')[0]).exists(), 'Markdown link resolves: '+p.relative_to(ROOT).as_posix()+' -> '+target)
 approved = json.loads((ROOT/'approved-media.json').read_text(encoding='utf-8'))
-check(approved['permission']['public_repository_publication_confirmed_by_user'] is True, 'Public screenshot publication permission recorded')
+check(approved['permission']['public_repository_publication_confirmed_by_user'] is True, 'Public media publication permission recorded')
 approved_paths = set()
 for record in approved['screenshots']:
     p = (ROOT/record['file']).resolve()
@@ -62,6 +63,33 @@ for record in approved['screenshots']:
 restricted = [p for p in ROOT.rglob('*') if p.is_file() and p.suffix.lower() in {'.jpg', '.jpeg', '.mp4', '.bin', '.apk'}]
 check(all(p.resolve() in approved_paths for p in restricted), 'Only individually approved eye screenshots present; no other restricted media')
 check(len(approved_paths) == len(approved['screenshots']) and len(approved_paths) > 0, 'Approved screenshot records are unique and match the files')
+archive_paths = set()
+for record in approved.get('archives', []):
+    p = (ROOT/record['file']).resolve()
+    check(p.is_relative_to(ROOT.resolve()) and p.is_file(), 'Approved archive path: '+record['file'])
+    check(record['publication_permission_confirmed'] is True and hashlib.sha256(p.read_bytes()).hexdigest() == record['sha256'], 'Approved media archive permission and hash: '+record['file'])
+    with zipfile.ZipFile(p) as z:
+        names = z.namelist()
+        check(all(not PurePosixPath(n.replace('\\', '/')).is_absolute() and '..' not in PurePosixPath(n.replace('\\', '/')).parts for n in names), 'Archive member paths remain relative: '+record['file'])
+        check(len(names) == len(set(names)) == record['member_count'], 'Archive member count and uniqueness: '+record['file'])
+        check(z.testzip() is None, 'Original media archive CRC check: '+record['file'])
+        check(not any(n.lower().endswith(('.mp4', '.mov', '.avi')) for n in names), 'Approved dry-eye archive has no original video')
+        check(json.loads(z.read('report.json')) == json.loads((p.parent/'report.json').read_text(encoding='utf-8')), 'Archive report matches extracted report')
+        check(z.read('trace.csv') == (p.parent/'trace.csv').read_bytes(), 'Archive trace matches exact extracted bytes')
+    archive_paths.add(p)
+for p in ROOT.rglob('*.zip'):
+    with zipfile.ZipFile(p) as z:
+        contains_media = any(n.lower().endswith(('.png', '.jpg', '.jpeg', '.mp4', '.mov', '.bin')) for n in z.namelist())
+        check(not contains_media or p.resolve() in archive_paths, 'Media-bearing ZIP is individually approved: '+p.relative_to(ROOT).as_posix())
+for record in approved.get('supplementary_files', []):
+    p = (ROOT/record['file']).resolve()
+    check(p.is_relative_to(ROOT.resolve()) and p.is_file() and record['publication_permission_confirmed'] is True and hashlib.sha256(p.read_bytes()).hexdigest() == record['sha256'], 'Approved symptom text permission and hash: '+record['file'])
+latest = ROOT/'dry-eye/phone-review-0918'
+latest_report = json.loads((latest/'report.json').read_text(encoding='utf-8'))
+latest_trace = list(csv.DictReader((latest/'trace.csv').open(encoding='utf-8')))
+check(len(latest_trace) == latest_report['exported_samples'] == 206, 'New 0.9.18 report contains 206 trace samples')
+check(latest_report['interval_seconds'] == 6.625 and latest_report['candidate_blink_seconds'] == 1, 'New report matches displayed dry-eye interval and blink candidate')
+check((latest/'trace.csv').read_bytes() == (ROOT/'dry-eye/similarity-0917/trace.csv').read_bytes(), '0.9.18 trace is the same saved-video trace as 0.9.17; not an independent case')
 result = {'date': '2026-11-28', 'scope': 'Evidence integrity only; not clinical validation or a new model evaluation', 'checklist_items': len(rows), 'status_counts': dict(collections.Counter(r['status'] for r in rows)), 'checks_passed': len(checks), 'checks': checks}
 (ROOT/'validation.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
 print(json.dumps({k:v for k,v in result.items() if k != 'checks'}, indent=2))

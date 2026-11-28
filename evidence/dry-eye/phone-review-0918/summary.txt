@@ -1,0 +1,14 @@
+Dry-eye phone analysis report
+
+This is an engineering report, not a dry-eye diagnosis or validated NIBUT.
+Result: EARLY_SIGNAL_CHANGE
+Sustained reflected-ring edge-signal reduction. Focus, motion, illumination and tear-film changes can all contribute. This is an experimental image-signal interval, not clinically validated NIBUT or a dry-eye diagnosis.
+
+report.json: source hash, app/device/decoder information and result.
+trace.csv: requested times, measured signal, tracking and baseline checks, and interval inclusion. NaN means not evaluated.
+aligned-*.png: measured crops rounded to 8-bit gray for viewing.
+sample-*.bin: exact measured crop pixels: big-endian int64 requested time in ms, followed by 25600 IEEE754 float64 gray values in row-major order, 160x160.
+preview-*.jpg: reduced, lossy source previews, not analysis input.
+anchor.png: lossless decoded anchor frame used for model localisation.
+
+No original video or source URI is included. The report contains eye images. It stays on the phone until you choose to share it.
